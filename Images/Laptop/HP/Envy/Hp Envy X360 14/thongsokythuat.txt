@@ -1,0 +1,13 @@
+Tên sản phẩm HP Envy x360 14
+Dòng máy Envy Series
+CPU AMD Ryzen 7 8840HS (tích hợp NPU – AI PC, hiệu năng cao, tiết kiệm điện)
+GPU Radeon Graphics (tích hợp)
+Màn hình 14.0 inch, OLED cảm ứng, 2.8K (2880×1800), hỗ trợ bút Stylus
+RAM / Bộ nhớ 32GB LPDDR5 / 1TB SSD NVMe PCIe
+Màu sắc Bạc sang trọng (Aluminum)
+Hệ điều hành Windows 11 Home bản quyền
+Cổng kết nối USB Type-C, USB Type-A, HDMI, jack 3.5mm
+Kết nối không dây Wi-Fi 6E, Bluetooth 5.3
+Pin Dung lượng ~55Wh
+Trọng lượng ~1.4 kg
+Thông tin chi tiết Ryzen 7 8840HS / Radeon Graphics / 32GB RAM / 1TB SSD / 14″ 2.8K OLED Touch / Windows 11

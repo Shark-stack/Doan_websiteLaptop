@@ -1,0 +1,47 @@
+CPU: AMD Ryzen™ 5 7535HS (6 nhân, 12 luồng, xung nhịp cơ bản 3.3 GHz, tối đa 4.55 GHz)
+
+GPU: AMD Radeon™ RX 6550M, 4GB GDDR6
+
+RAM: 8GB DDR5-4800 MHz (1x8GB)
+
+Ổ cứng: 512GB SSD PCIe Gen4 NVMe
+
+ Màn hình
+
+Kích thước: 15.6 inch
+
+Độ phân giải: Full HD (1920 x 1080)
+
+Tấm nền: IPS, chống chói
+
+Tần số quét: 144Hz
+
+Độ sáng: 300 nits
+
+ Cổng kết nối
+
+USB: 2x USB Type-A 3.0, 1x USB Type-C
+
+HDMI: 1x HDMI 2.1
+
+Jack âm thanh: 1x 3.5mm
+
+Đầu đọc thẻ nhớ: 1x SD card reader
+
+ Kết nối không dây
+
+Wi-Fi: Wi-Fi 6
+
+Bluetooth: Bluetooth 5.2
+
+ Pin & Hệ điều hành
+
+Pin: 4-cell, 70Wh
+
+Hệ điều hành: Windows 11 Home
+
+ Kích thước & Trọng lượng
+
+Kích thước: 14.09" x 10.04" x 0.93"
+
+Trọng lượng: Khoảng 2.3 kg

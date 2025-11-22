@@ -1,0 +1,13 @@
+Tên sản phẩm Dell Gaming G15 5515
+Dòng máy Gaming Series
+CPU AMD Ryzen 5 5600H (6C/12T, 4.2GHz) hoặc Ryzen 7 5800H (8C/16T, 4.4GHz)
+VGA NVIDIA GeForce RTX 3050 Ti (90W) hoặc RTX 3060 (115W)
+Màn hình 15.6 inch, Full HD (1920×1080), IPS LCD, 120Hz / 165Hz, 250 nits, hỗ trợ G-SYNC
+RAM / Bộ nhớ 8GB / 16GB / 32GB DDR4 3200MHz (tối đa 32GB) / SSD 256GB – 1TB PCIe NVMe
+Màu sắc Gray, Green
+Hệ điều hành Windows 11 Home / Pro
+Cổng kết nối 1× USB Type-C, 2× USB-A, 1× HDMI 2.1, 1× RJ-45, SD card reader, jack 3.5mm
+Kết nối không dây Wi-Fi 6, Bluetooth 5.2
+Pin 56Wh hoặc 86Wh
+Trọng lượng ~2.81 kg
+Thông tin chi tiết Ryzen 5 5600H / RTX 3050 Ti hoặc Ryzen 7 5800H / RTX 3060 / 15.6″ FHD IPS 120Hz–165Hz / RAM tối đa 32GB / SSD 1TB / Windows 11

@@ -1,0 +1,13 @@
+Tên sản phẩm Dell Inspiron 15 3520
+Dòng máy Inspiron Series
+CPU Intel Core i5-1235U (12th Gen Alder Lake, 10 nhân – 12 luồng, 1.3GHz – 4.4GHz, tiết kiệm điện)
+GPU Intel Iris Xe Graphics (tích hợp)
+Màn hình 15.6 inch, Full HD (1920×1080), WVA/IPS, 120Hz, Anti-Glare, 250 nits
+RAM / Bộ nhớ 16GB DDR4 2666MHz (2×8GB, tối đa 16GB) / 512GB SSD NVMe PCIe + khe HDD 2.5" mở rộng
+Màu sắc Đen (Plastic / Nhựa cao cấp)
+Hệ điều hành Windows 11 Home SL bản quyền + Office Home & Student 2021
+Cổng kết nối HDMI 1.4, USB 3.2 Gen 1 Type-A, USB 2.0, khe thẻ SD, jack 3.5mm
+Kết nối không dây Wi-Fi 5 (802.11ac), Bluetooth 5.0/5.2
+Pin 3 cell, 41 Wh
+Trọng lượng ~1.9 kg
+Thông tin chi tiết Core i5-1235U / Iris Xe / 16GB DDR4 / 512GB SSD / 15.6″ FHD IPS 120Hz / Windows 11

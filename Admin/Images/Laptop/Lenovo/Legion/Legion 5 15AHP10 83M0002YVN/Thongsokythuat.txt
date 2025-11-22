@@ -1,0 +1,13 @@
+Tên sản phẩm Lenovo Legion 5 15AHP10 (83M0002YVN)
+Dòng máy Legion Series
+CPU AMD Ryzen 7 7600HX (8 nhân, 16 luồng, tối đa 5.1 GHz)
+GPU NVIDIA GeForce RTX 5050 8GB GDDR7
+Màn hình 15.1 inch, WQXGA OLED, 165Hz, 100% DCI-P3, 500 nits, Dolby Vision, HDR True Black 600
+RAM / Bộ nhớ 16GB DDR5 5600MHz (hỗ trợ tối đa 64GB) / 512GB SSD PCIe Gen4
+Màu sắc Eclipse Black
+Hệ điều hành Windows 11 Home
+Cổng kết nối 1× USB-C 3.2 Gen2, 1× USB-C (USB4), 3× USB-A 3.2 Gen1, 1× HDMI 2.1, 1× RJ45 LAN, 1× jack tai nghe/mic combo, E-camera switch
+Kết nối không dây Wi-Fi 7, Bluetooth 5.4
+Pin 4-cell, 80Wh, sạc nhanh 245W
+Trọng lượng ~1.9 kg
+Thông tin chi tiết Ryzen 7 7600HX / RTX 5050 8GB / RAM 16GB / SSD 512GB / 15.1″ 2.5K OLED / Windows 11

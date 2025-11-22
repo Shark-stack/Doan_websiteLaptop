@@ -1,0 +1,13 @@
+Tên sản phẩm HP Envy 13
+Dòng máy Envy Series
+CPU Intel Core i5-1335U (10 nhân – 12 luồng, xung nhịp tối đa 4.6 GHz)
+GPU Intel Iris Xe Graphics (tích hợp)
+Màn hình 14.0 inch, FHD (1920×1080), IPS, cảm ứng đa điểm, 60Hz, 250 nits
+RAM / Bộ nhớ 16GB LPDDR4x / 512GB SSD NVMe PCIe
+Màu sắc Bạc sang trọng (Aluminum)
+Hệ điều hành Windows 11 Home bản quyền
+Cổng kết nối 1× USB Type-C, 2× USB Type-A, HDMI 2.1, đầu đọc thẻ SD, jack 3.5mm
+Kết nối không dây Wi-Fi 6E, Bluetooth 5.3
+Pin 4 cell, 45 Wh
+Trọng lượng ~1.52 kg
+Thông tin chi tiết Core i5-1335U / Iris Xe / 16GB RAM / 512GB SSD / 14″ FHD Touch / Windows 11

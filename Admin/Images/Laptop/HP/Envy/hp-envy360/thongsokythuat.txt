@@ -1,0 +1,9 @@
+Dòng máy:	HP Envy x360 14	Laptop cao cấp, xoay gập 2-trong-1 (360 độ), có thể dùng như máy tính xách tay hoặc máy tính bảng.
+CPU/Chip:	AMD Ryzen 7 8840HS	Chip mới nhất của AMD (Thế hệ Ryzen 8000), có tích hợp bộ xử lý thần kinh NPU (Neural Processing Unit), định vị là chip AI PC. Chip HS đảm bảo hiệu năng cao trong thân hình mỏng nhẹ.
+Tính năng AI:	Tích hợp NPU	Tăng tốc các tác vụ AI và học máy, tương tự như chip Snapdragon X Plus (nhưng đây là phiên bản AMD).
+RAM:	32GB	Dung lượng RAM lớn, tiêu chuẩn cao nhất cho khả năng đa nhiệm và xử lý các tác vụ sáng tạo chuyên nghiệp mượt mà.
+Ổ cứng:	1TB SSD	Dung lượng lớn (gấp đôi 512GB tiêu chuẩn), tốc độ cao NVMe, thoải mái lưu trữ dữ liệu lớn và dự án.
+Màn hình:	14 inch Cảm ứng 2.8K OLED	Điểm mạnh nhất của máy: Độ phân giải siêu nét (2.8K, tức khoảng 2880 x 1800), tấm nền OLED cho màu đen tuyệt đối, độ tương phản vô hạn và màu sắc siêu rực rỡ.
+Phụ kiện:	Hỗ trợ Bút (Pen)	Bút Stylus thường được tặng kèm, tối ưu cho việc vẽ, viết, ghi chú và thiết kế trên màn hình cảm ứng.
+Hệ điều hành:	Windows 11	Đã bao gồm bản quyền.
+Phần mềm:	Office Home & Student 2021 (HS21)	Bộ Office bản quyền vĩnh viễn (lưu ý: là phiên bản 2021, không phải 2024 mới nhất).

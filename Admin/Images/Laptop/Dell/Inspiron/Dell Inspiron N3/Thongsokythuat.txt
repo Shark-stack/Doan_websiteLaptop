@@ -1,0 +1,13 @@
+Tên sản phẩm Dell Inspiron N3
+Dòng máy Inspiron Series
+CPU Intel Core i5-1335U (10 nhân – 12 luồng, 1.3GHz – 4.6GHz)
+GPU Intel Iris Xe Graphics (tích hợp)
+Màn hình 15.6 inch, Full HD (1920×1080), LED-Backlit, Anti-Glare, 120Hz, 250 nits
+RAM / Bộ nhớ 16GB DDR4 3200MHz (2 khe, tối đa 32GB) / 512GB SSD NVMe PCIe
+Màu sắc Xám bạc (Plastic / Nhựa cao cấp)
+Hệ điều hành Windows 11 Home bản quyền
+Cổng kết nối USB Type-C, USB 3.2 Gen 1, HDMI 1.4b, LAN (RJ-45), đầu đọc thẻ SD, jack 3.5mm
+Kết nối không dây Wi-Fi 6, Bluetooth 5.2
+Pin 4 cell, 54 Wh
+Trọng lượng ~1.75 kg
+Thông tin chi tiết Core i5-1335U / Iris Xe / 16GB RAM / 512GB SSD / 15.6″ FHD 120Hz / Windows 11

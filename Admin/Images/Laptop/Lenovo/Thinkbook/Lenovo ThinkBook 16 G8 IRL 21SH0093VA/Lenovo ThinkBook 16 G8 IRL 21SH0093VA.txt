@@ -1,0 +1,23 @@
+LENOVO ThinkBook 16 G8 IRL 21SH0093VA
+ Dòng máy    ThinkBook 16 Series
+ CPU        Intel Core 5 210H (8 nhân / 12 luồng) - 2.20 GHz (Boost lên ~4.80 GHz)
+ VGA        Intel Integrated Graphics
+ Màn hình   16.0 inch WUXGA (1920×1200), IPS, chống chói (Anti-glare), 300 nits, ~45% NTSC, 60 Hz
+ RAM/Bộ nhớ 16GB DDR5-5600 (1x16GB), 2 khe, hỗ trợ tối đa 64GB / 512GB SSD M.2 2242 PCIe 4.0×4 NVMe
+ Màu sắc    Arctic Grey (Xám)
+ Hệ điều hành No OS / Free DOS (không đi kèm hệ điều hành)
+ Cổng kết nối 1 x USB-A 3.2 Gen1 (5Gbps)
+              1 x USB-A Always-On (USB-3.2 Gen-1)
+              1 x USB-C 3.2 Gen2 (10Gbps, PD 3.0, DisplayPort 1.4)
+              1 x USB-C Thunderbolt 4 / USB4 (40 Gbps, PD 3.0, DisplayPort 2.1)
+              1 x HDMI 2.1 (lên tới 4K@60Hz)
+              1 x Jack tai nghe / mic combo 3.5mm
+              1 x Ethernet RJ-45
+              1 x SD card reader
+ Kết nối không dây Wi-Fi 6E (802.11ax 2×2) + Bluetooth 5.3
+ Pin        45 Wh, sạc qua USB-C 65W
+ Trọng lượng ~1.70 kg
+ Thông tin chi tiết Core 5-210H /16GB/512GB SSD/16-inch WUXGA/Intel Graphics
+
+ Giá: 18.990.000đ
+

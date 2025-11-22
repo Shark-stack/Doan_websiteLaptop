@@ -1,0 +1,13 @@
+Tên sản phẩm ASUS Vivobook S3607VA
+Dòng máy Vivobook Series 
+CPU Intel Core i7-13620H (Gen 13, Raptor Lake, 10 nhân – 16 luồng, tối đa 4.9GHz)
+VGA Intel Iris Xe Graphics (tích hợp)
+Màn hình 16 inch, WUXGA (1920×1200), 16:10, IPS hoặc OLED (tùy phiên bản), chống chói
+RAM / Bộ nhớ 16GB LPDDR5 (hàn trên bo mạch, không nâng cấp) / 512GB SSD NVMe PCIe Gen4
+Màu sắc Silver, Blue
+Hệ điều hành Windows 11 Home bản quyền
+Cổng kết nối 1× USB Type-C (Power Delivery + DisplayPort) + 1× USB-A 3.2 Gen1
+Kết nối không dây Wi-Fi 6E / Wi-Fi 6, Bluetooth 5.x
+Pin ~70–75 Wh
+Trọng lượng ~1.8 kg
+Thông tin chi tiết Core i7-13620H / Iris Xe Graphics / 16GB RAM LPDDR5 / 512GB SSD / 16″ WUXGA 16:10 / Windows 11

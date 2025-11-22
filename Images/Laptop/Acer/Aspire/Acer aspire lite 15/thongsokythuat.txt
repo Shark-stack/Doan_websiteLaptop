@@ -1,0 +1,13 @@
+Tên sản phẩm Acer Aspire AL15-72P-7232
+Dòng máy Acer Aspire
+CPU Intel Core i7-13620H (Thế hệ 13, Raptor Lake, 10 nhân – 16 luồng, Max Turbo 4.9GHz, 24MB Cache)
+VGA Intel UHD Graphics (tích hợp)
+Màn hình 15.6 inch Full HD (1920×1080), IPS, 60Hz, ~250 nits, 45% NTSC
+RAM/Bộ nhớ 16GB DDR5 4800MHz (2 khe, nâng tối đa 64GB) / SSD 512GB NVMe PCIe (nâng tối đa 2TB)
+Màu sắc Xám (tùy phiên bản)
+Hệ điều hành Windows 11 Home bản quyền
+Cổng kết nối 1 × USB-C (DisplayPort, Power Delivery), 3 × USB 3.2 Gen 1 Type-A, 1 × HDMI 1.4, khe MicroSD
+Kết nối không dây Wi-Fi 6/6E, Bluetooth 5.1 (hoặc cao hơn)
+Pin ~58 Whr, 3 Cell
+Trọng lượng ~1.79 kg
+Thông tin chi tiết Core i7-13620H / Intel UHD / 16GB DDR5 / 512GB SSD / 15.6" FHD IPS / Windows 11

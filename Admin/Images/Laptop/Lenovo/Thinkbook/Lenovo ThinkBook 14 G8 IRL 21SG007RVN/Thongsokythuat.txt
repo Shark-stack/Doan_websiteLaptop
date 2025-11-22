@@ -1,0 +1,13 @@
+Tên sản phẩm Lenovo ThinkBook 14 G8 IRL (21SG007RVN)
+Dòng máy ThinkBook Series
+CPU Intel Core i5-210H (8 nhân, 12 luồng, 2.2–4.8 GHz)
+GPU Intel Integrated Graphics
+Màn hình 14.0 inch WUXGA (1920×1200), IPS, 300 nits, chống chói, 45% NTSC, 60Hz
+RAM / Bộ nhớ 16GB DDR5-5600 (1×16GB, 2 khe, hỗ trợ tối đa 64GB) / 1TB SSD M.2 2242 PCIe 4.0×4 NVMe
+Màu sắc Arctic Grey
+Hệ điều hành Windows 11 Home
+Cổng kết nối 1× USB-A 3.2 Gen1, 1× USB-A Always-On 3.2 Gen1, 1× USB-C 3.2 Gen2 / PD 3.0 / DisplayPort 1.4, 1× USB-C Thunderbolt 4 / USB4 40Gbps / PD 3.0 / DisplayPort 2.1, 1× HDMI 2.1 (up to 4K@60Hz), 1× jack tai nghe/mic 3.5mm, 1× RJ-45 LAN, 1× SD card reader
+Kết nối không dây Wi-Fi 6E (802.11ax 2×2), Bluetooth 5.3
+Pin 45 Wh
+Trọng lượng ~1.36 kg
+Thông tin chi tiết Core i5-210H / 16GB / 1TB SSD / 14″ WUXGA / Intel Graphics

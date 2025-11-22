@@ -1,0 +1,13 @@
+Tên sản phẩm	MacBook Air M4 13 inch 2025
+ Dòng máy	Macbook Air
+ CPU	Apple M4 (10 nhân)
+ VGA	8 nhân GPU (có tùy chọn 10 GPU)
+ Màn hình	13.6 inch (2560 x 1664) Liquid Retina, độ sáng 500 nit, 1 tỷ màu, P3
+ RAM/Bộ nhớ	16GB (tùy chọn 24GB / 32GB) / 256GB - 512GB - 1TB - 2TB (tùy chọn)
+ Màu sắc	Silver, Blue
+ Hệ điều hành	MacOS
+ Cổng kết nối	1 x MagSafe 3 - 2 x Thunderbolt 4 / USB-C - 1 x jack tai nghe 3.5mm
+ Kết nối không dây	Wi-Fi 6E + Bluetooth 5.3
+ Pin	~53.6 Wh, sạc nhanh
+ Trọng lượng	~1.24 kg
+ Thông tin chi tiết	M4 10CPU/8GPU/16GB/256GB/13.6 inch 2560 x 1664 pixels

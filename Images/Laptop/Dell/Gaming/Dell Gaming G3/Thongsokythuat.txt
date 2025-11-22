@@ -1,0 +1,13 @@
+Tên sản phẩm Dell Gaming G3
+Dòng máy Gaming series
+CPU Intel Core i5-10300H (4 nhân – 8 luồng, tối đa 4.5GHz)
+VGA NVIDIA GeForce GTX 1650 4GB GDDR6
+Màn hình 15.6 inch, Full HD (1920×1080), WVA Anti-Glare LED, 60Hz / 120Hz / 144Hz, độ sáng 220–300 nits, thời gian phản hồi 19–35ms
+RAM / Bộ nhớ 8GB hoặc 16GB DDR4 2933MHz (2 khe, tối đa 16GB) / SSD 256GB – 512GB PCIe NVMe hoặc HDD 1TB 5400RPM
+Màu sắc Eclipse Black
+Hệ điều hành Windows 10 Home / Pro
+Cổng kết nối 1× USB-C 3.2 Gen1, 2× USB-A 3.2 Gen1, 1× HDMI 2.0, 1× RJ-45 LAN, 1× Jack 3.5mm, đầu đọc thẻ SD
+Kết nối không dây Wi-Fi 6, Bluetooth 5.0
+Pin 3-cell 51Wh hoặc 4-cell 68Wh
+Trọng lượng ~2.56 kg
+Thông tin chi tiết i5-10300H / GTX 1650 4GB / RAM 8–16GB DDR4 / SSD 256–512GB hoặc HDD 1TB / 15.6″ FHD WVA / Windows 10

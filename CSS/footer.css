@@ -1,0 +1,351 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+}
+
+footer {
+  width: 100%;
+  background: #1b1a1a;
+  color: white;
+}
+
+.khung {
+  max-width: 1525px;
+  margin: 0 auto;
+  padding: 20px 15px;
+}
+
+.khungtren {
+  padding: 20px 0;
+  border-bottom: 1px solid #444;
+  text-align: center;
+}
+
+.nd1 {
+  font-size: 22px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.nd2 {
+  color: #e3ded5;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.khunggiua {
+  display: flex;
+  flex-wrap: wrap;
+  padding: 30px 0;
+  border-bottom: 1px solid #444;
+}
+
+.khunggiuatrai,
+.khunggiuagiua,
+.khunggiuaphai,
+.khunggiuacuoi {
+  flex: 1;
+  min-width: 300px;
+  padding: 0 20px;
+}
+
+.section-title {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  color: #fff;
+}
+
+.contact-info p {
+  margin-bottom: 15px;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.contact-info .phone {
+  font-weight: bold;
+  margin-top: 5px;
+}
+
+ul {
+  list-style: none;
+}
+
+ul li {
+  margin-bottom: 10px;
+}
+
+ul li a {
+  color: #e3ded5;
+  text-decoration: none;
+  font-size: 14px;
+  transition: color 0.3s;
+  display: inline-block;
+}
+
+ul li a:hover {
+  color: #fff;
+  text-decoration: underline;
+}
+
+.payment-methods {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.payment-method {
+  background: #333;
+  padding: 10px;
+  text-align: center;
+  border-radius: 5px;
+  font-size: 12px;
+}
+
+.certificates {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.certificate {
+  text-align: center;
+  flex: 1;
+  min-width: 120px;
+}
+
+.certificate img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.certificate img:hover {
+  cursor: pointer;
+  transform: scale(1.05);
+}
+
+.khungduoi {
+  padding: 20px 0;
+  text-align: center;
+}
+
+.websites {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin: 20px 0;
+  flex-wrap: wrap;
+}
+
+.website-item {
+  text-align: center;
+  flex: 0 0 auto;
+}
+
+.website-item p {
+  margin-top: 5px;
+  font-size: 14px;
+}
+
+.copyright {
+  font-size: 14px;
+  color: #e3ded5;
+  margin-top: 20px;
+  line-height: 1.5;
+  padding: 0 10px;
+}
+
+/* Responsive Design */
+/* Tablet */
+@media (max-width: 1024px) {
+  .khunggiuatrai,
+  .khunggiuagiua,
+  .khunggiuaphai,
+  .khunggiuacuoi {
+    flex: 1 1 50%;
+    min-width: 250px;
+    padding: 0 15px;
+    margin-bottom: 20px;
+  }
+
+  .khunggiua {
+    padding: 20px 0;
+  }
+
+  .payment-methods {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .websites {
+    gap: 20px;
+  }
+}
+
+/* Mobile Large */
+@media (max-width: 768px) {
+  .khung {
+    padding: 15px 10px;
+  }
+
+  .khunggiua {
+    flex-direction: column;
+    padding: 20px 0;
+  }
+
+  .khunggiuatrai,
+  .khunggiuagiua,
+  .khunggiuaphai,
+  .khunggiuacuoi {
+    flex: 1 1 100%;
+    min-width: 100%;
+    padding: 15px 0;
+    border-right: none;
+    border-bottom: 1px solid #444;
+    margin-bottom: 0;
+  }
+
+  .khunggiuacuoi {
+    border-bottom: none;
+  }
+
+  .nd1 {
+    font-size: 20px;
+  }
+
+  .nd2 {
+    font-size: 15px;
+  }
+
+  .section-title {
+    font-size: 17px;
+  }
+
+  .payment-methods {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+  }
+
+  .websites {
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+  }
+
+  .website-item {
+    width: 100%;
+    max-width: 200px;
+  }
+
+  .certificates {
+    justify-content: center;
+  }
+
+  .certificate {
+    min-width: 100px;
+  }
+}
+
+/* Mobile Small */
+@media (max-width: 480px) {
+  .khung {
+    padding: 10px 5px;
+  }
+
+  .khungtren {
+    padding: 15px 0;
+  }
+
+  .nd1 {
+    font-size: 18px;
+    margin-bottom: 8px;
+  }
+
+  .nd2 {
+    font-size: 14px;
+  }
+
+  .khunggiua {
+    padding: 15px 0;
+  }
+
+  .khunggiuatrai,
+  .khunggiuagiua,
+  .khunggiuaphai,
+  .khunggiuacuoi {
+    padding: 12px 0;
+  }
+
+  .section-title {
+    font-size: 16px;
+    margin-bottom: 15px;
+  }
+
+  .contact-info p,
+  ul li a {
+    font-size: 13px;
+  }
+
+  .payment-methods {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .payment-method {
+    padding: 8px 5px;
+    font-size: 11px;
+  }
+
+  .certificates {
+    gap: 10px;
+  }
+
+  .certificate {
+    min-width: 80px;
+  }
+
+  .websites {
+    margin: 15px 0;
+    gap: 10px;
+  }
+
+  .website-item p {
+    font-size: 13px;
+  }
+
+  .copyright {
+    font-size: 13px;
+    margin-top: 15px;
+  }
+}
+
+/* Extra Small Mobile */
+@media (max-width: 360px) {
+  .khunggiuatrai,
+  .khunggiuagiua,
+  .khunggiuaphai,
+  .khunggiuacuoi {
+    padding: 10px 0;
+  }
+
+  .payment-methods {
+    grid-template-columns: 1fr;
+  }
+
+  .certificates {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .certificate {
+    width: 100%;
+    max-width: 150px;
+  }
+}

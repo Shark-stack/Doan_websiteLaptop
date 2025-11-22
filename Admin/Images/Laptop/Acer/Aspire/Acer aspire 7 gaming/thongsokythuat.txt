@@ -1,0 +1,13 @@
+Tên sản phẩm Acer Aspire 7 Ryzen 5 5500U GTX 1650
+Dòng máy Acer Aspire
+CPU AMD Ryzen 5 5500U (6 nhân, 12 luồng, 2.1GHz – 4.0GHz, 8MB Cache)
+VGA NVIDIA GeForce GTX 1650 4GB GDDR6
+Màn hình 15.6 inch IPS, Full HD (1920×1080), 60Hz, Acer ComfyView – Anti-Glare
+RAM/Bộ nhớ 8GB DDR4 3200MHz (1×8GB, 2 khe, nâng tối đa 32GB) / SSD 256GB NVMe PCIe (hỗ trợ HDD/SSD nâng tối đa 1TB)
+Màu sắc Đen
+Hệ điều hành Windows 11 Home SL
+Cổng kết nối 1 × USB-C (USB 3.2 Gen 1), 2 × USB 3.2, 1 × USB 2.0, HDMI, LAN (RJ45), jack 3.5mm
+Kết nối không dây Wi-Fi 6 (802.11ax), Bluetooth 5.1
+Pin ~48 Wh, 3 Cell
+Trọng lượng ~2.1 kg
+Thông tin chi tiết Ryzen 5 5500U / GTX 1650 4GB / 8GB / 256GB SSD / 15.6" FHD IPS / Win 11

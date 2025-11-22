@@ -1,0 +1,13 @@
+Tên sản phẩm Acer Nitro V 15 ProPanel ANV15-41-R7AP
+Dòng máy Nitro series
+CPU AMD Ryzen 5 7535HS (6 nhân, 12 luồng, 3.3GHz – 4.5GHz)
+VGA NVIDIA GeForce RTX 4050 6GB GDDR6 (Ada Lovelace)
+Màn hình 15.6 inch Full HD (1920×1080), IPS, 144Hz
+RAM / Bộ nhớ 16GB DDR5 (2×8GB, nâng cấp được) / SSD 512GB NVMe PCIe (hỗ trợ nâng cấp)
+Màu sắc Obsidian Black
+Hệ điều hành Windows 11 Home bản quyền (hỗ trợ AI Copilot)
+Cổng kết nối 1 × USB-C (full-featured), 2 × USB-A 3.2 Gen 2, 1 × USB-A 2.0, 1 × HDMI 2.1, jack tai nghe 3.5mm
+Kết nối không dây Wi-Fi 6, Bluetooth
+Pin 4 Cell, 90 Wh
+Trọng lượng ~2.1 kg (một số trang bán ghi ~2.27 kg)
+Thông tin chi tiết Ryzen 5 7535HS / RTX 4050 6GB / 16GB DDR5 / 512GB SSD / 15.6" FHD IPS 144Hz / Windows 11

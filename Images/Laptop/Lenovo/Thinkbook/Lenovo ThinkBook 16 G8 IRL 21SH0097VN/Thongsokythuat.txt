@@ -1,0 +1,13 @@
+Tên sản phẩm Lenovo ThinkBook 16 G8 IRL (21SH0097VN)
+Dòng máy ThinkBook Series
+CPU Intel Core i5-210H (8 nhân, 12 luồng, boost ~4.80 GHz)
+GPU Intel UHD Graphics (tích hợp)
+Màn hình 16.0 inch WUXGA (1920×1200), IPS, 300 nits, chống chói, tỷ lệ 16:10, ~45% NTSC, 60Hz
+RAM / Bộ nhớ 16GB DDR5-5600 (2 khe, hỗ trợ tối đa 64GB) / 512GB SSD PCIe NVMe (có khe mở rộng)
+Màu sắc Arctic Grey
+Hệ điều hành Windows 11 Home
+Cổng kết nối 1× USB-A 3.2 Gen1 5Gbps, 1× USB-A Always-On 5Gbps, 1× USB-C 3.2 Gen2 10Gbps (DisplayPort 1.4), 1× USB-C Thunderbolt 4 / USB4 40Gbps, 1× HDMI 2.1 (up to 4K@60Hz), 1× jack tai nghe/mic 3.5mm, 1× RJ-45 LAN, 1× SD card reader
+Kết nối không dây Wi-Fi 6E, Bluetooth 5.3
+Pin 45 Wh (phiên bản 71 Wh tùy cấu hình)
+Trọng lượng ~1.7 kg
+Thông tin chi tiết Core i5-210H / 16GB / 512GB SSD / 16″ WUXGA / Intel Graphics

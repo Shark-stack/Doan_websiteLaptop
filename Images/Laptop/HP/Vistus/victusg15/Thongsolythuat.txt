@@ -1,0 +1,43 @@
+CPU: Intel® Core™ i5-12450H (12MB L3 cache, 8 nhân, 12 luồng, xung nhịp tối đa 4.4 GHz)
+
+GPU: NVIDIA® GeForce RTX™ 2050 Laptop GPU (4GB GDDR6)
+
+RAM: 16GB DDR4-3200 (2x8GB)
+
+Ổ cứng: 512GB SSD PCIe
+
+ Màn hình
+Kích thước: 15.6 inch
+
+Độ phân giải: Full HD (1920 x 1080)
+
+Tấm nền: IPS, chống chói
+
+Tần số quét: 144Hz
+
+ Cổng kết nối
+USB: 1x USB Type-C, 2x USB Type-A
+
+HDMI: 1x HDMI 2.1
+
+Jack âm thanh: 1x 3.5mm
+
+Đầu đọc thẻ nhớ: 1x SD card reader
+
+ Kết nối không dây
+
+Wi-Fi: Wi-Fi 6
+
+Bluetooth: Bluetooth 5.2
+
+ Pin & Hệ điều hành
+
+Pin: 4-cell, 70Wh
+
+Hệ điều hành: Windows 11 Home
+
+ Kích thước & Trọng lượng
+
+Kích thước: 359.5 x 242.5 x 23.5 mm
+
+Trọng lượng: Khoảng 2.3 kg

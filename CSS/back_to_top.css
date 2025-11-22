@@ -1,0 +1,418 @@
+* {
+  margin: 0px;
+  padding: 0px;
+}
+
+:root {
+  --fpt-red: #e11b22;
+  --fpt-blue: #007bff;
+  --fpt-dark-blue: #0056b3;
+  --fpt-light-bg: #252525;
+  --fpt-text: #333333;
+  --fpt-gray: #6c757d;
+  --fpt-white: #ffffff;
+  --fpt-shadow: rgba(225, 27, 34, 0.3);
+  --fpt-shadow-hover: rgba(255, 0, 0, 0.3);
+}
+
+.back-to-top-btn {
+  position: fixed;
+  bottom: 100px; /* Cùng đường thẳng dọc */
+  right: 30px; /* Cùng đường thẳng ngang */
+  z-index: 1000;
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.top-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 60px;
+  height: 60px;
+  background: var(--fpt-red); /* Màu đỏ FPT giống nút contact */
+  border: none;
+  border-radius: 50%;
+  color: white;
+  text-decoration: none;
+  box-shadow: 0 4px 15px var(--fpt-shadow);
+  transition: all 0.3s ease;
+  font-size: 20px;
+  cursor: pointer;
+  opacity: 0;
+  visibility: hidden;
+  border: 2px solid var(--fpt-white);
+  transform: translateY(20px);
+  position: relative;
+  overflow: hidden;
+}
+
+.top-btn::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    45deg,
+    transparent,
+    rgba(255, 255, 255, 0.2),
+    transparent
+  );
+  transform: translateX(-100%);
+  transition: transform 0.6s ease;
+}
+
+.top-btn:hover::before {
+  transform: translateX(100%);
+}
+
+.top-btn.show {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.top-btn:hover {
+  transform: scale(1.1) translateY(-2px);
+  box-shadow: 0 10px 30px var(--fpt-shadow-hover);
+  background: var(--fpt-red);
+  color: white;
+}
+
+.top-btn:active {
+  transform: scale(0.95);
+  transition: transform 0.1s ease;
+}
+
+/* Tooltip */
+.top-btn::after {
+  content: "Lên đầu trang";
+  position: absolute;
+  right: 100%;
+  top: 50%;
+  transform: translateY(-50%);
+  background: var(--fpt-text);
+  color: var(--fpt-white);
+  padding: 8px 12px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 500;
+  white-space: nowrap;
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.3s ease;
+  margin-right: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.top-btn::after {
+  content: "Lên đầu trang";
+}
+
+.top-btn:hover::after {
+  opacity: 1;
+  visibility: visible;
+}
+
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+    box-shadow: 0 4px 15px var(--fpt-shadow);
+  }
+  50% {
+    transform: scale(1.05);
+    box-shadow: 0 6px 20px var(--fpt-shadow);
+  }
+  100% {
+    transform: scale(1);
+    box-shadow: 0 4px 15px var(--fpt-shadow);
+  }
+}
+
+.top-btn {
+  animation: pulse 3s infinite;
+}
+
+.top-btn.show:hover {
+  animation: none;
+}
+
+@keyframes slideInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.top-btn.show {
+  animation: slideInUp 0.5s ease forwards;
+}
+
+/* ========== ENHANCED RESPONSIVE BREAKPOINTS ========== */
+
+/* Large tablets and small desktops (1025px - 1200px) */
+@media (max-width: 1200px) {
+  .back-to-top-btn {
+    right: 25px;
+    bottom: 95px;
+  }
+
+  .top-btn {
+    width: 58px;
+    height: 58px;
+    font-size: 19px;
+  }
+}
+
+/* Tablets (769px - 1024px) */
+@media (max-width: 1024px) {
+  .back-to-top-btn {
+    right: 22px;
+    bottom: 92px;
+  }
+
+  .top-btn {
+    width: 56px;
+    height: 56px;
+    font-size: 18px;
+  }
+
+  .top-btn::after {
+    font-size: 11px;
+    padding: 6px 10px;
+  }
+}
+
+/* Small tablets and large phones (577px - 768px) */
+@media (max-width: 768px) {
+  .back-to-top-btn {
+    bottom: 90px;
+    right: 20px;
+  }
+
+  .top-btn {
+    width: 50px;
+    height: 50px;
+    font-size: 18px;
+    border-width: 1.5px;
+  }
+
+  .top-btn::after {
+    content: "Lên đầu";
+    font-size: 10px;
+    padding: 5px 8px;
+    margin-right: 8px;
+  }
+
+  /* Reduce animation intensity on mobile */
+  @keyframes pulse {
+    0% {
+      transform: scale(1);
+      box-shadow: 0 3px 12px var(--fpt-shadow);
+    }
+    50% {
+      transform: scale(1.03);
+      box-shadow: 0 5px 15px var(--fpt-shadow);
+    }
+    100% {
+      transform: scale(1);
+      box-shadow: 0 3px 12px var(--fpt-shadow);
+    }
+  }
+}
+
+/* Mobile phones (481px - 576px) */
+@media (max-width: 576px) {
+  .back-to-top-btn {
+    bottom: 85px;
+    right: 18px;
+  }
+
+  .top-btn {
+    width: 48px;
+    height: 48px;
+    font-size: 17px;
+    border-width: 1.5px;
+  }
+
+  .top-btn::after {
+    display: none; /* Hide tooltip on very small screens */
+  }
+
+  .top-btn:hover {
+    transform: scale(1.05) translateY(-1px);
+  }
+
+  /* Simpler animation for better performance on mobile */
+  @keyframes pulse {
+    0% {
+      transform: scale(1);
+    }
+    50% {
+      transform: scale(1.02);
+    }
+    100% {
+      transform: scale(1);
+    }
+  }
+}
+
+/* Very small phones (320px - 480px) */
+@media (max-width: 480px) {
+  .back-to-top-btn {
+    bottom: 80px;
+    right: 15px;
+  }
+
+  .top-btn {
+    width: 45px;
+    height: 45px;
+    font-size: 16px;
+    border-width: 1px;
+  }
+
+  /* Further reduce animation for very small devices */
+  .top-btn {
+    animation: pulse 4s infinite;
+  }
+}
+
+/* Extra small devices (max-width: 320px) */
+@media (max-width: 320px) {
+  .back-to-top-btn {
+    bottom: 75px;
+    right: 12px;
+  }
+
+  .top-btn {
+    width: 42px;
+    height: 42px;
+    font-size: 15px;
+  }
+}
+
+/* Landscape orientation for mobile */
+@media (max-height: 500px) and (orientation: landscape) {
+  .back-to-top-btn {
+    bottom: 70px;
+    right: 15px;
+  }
+
+  .top-btn {
+    width: 44px;
+    height: 44px;
+    font-size: 16px;
+  }
+
+  .top-btn::after {
+    display: block; /* Show tooltip in landscape */
+    font-size: 10px;
+    padding: 4px 6px;
+  }
+}
+
+/* High-DPI displays */
+@media (min-resolution: 192dpi) {
+  .top-btn {
+    border-width: 1.5px;
+  }
+}
+
+/* Reduced motion for accessibility */
+@media (prefers-reduced-motion: reduce) {
+  .top-btn {
+    animation: none;
+    transition: none;
+  }
+
+  .top-btn::before {
+    display: none;
+  }
+
+  .top-btn.show {
+    animation: none;
+  }
+
+  .top-btn:hover {
+    transform: none;
+  }
+}
+
+/* Dark mode support */
+@media (prefers-color-scheme: dark) {
+  .top-btn::after {
+    background: #333;
+    color: #fff;
+  }
+}
+
+/* Touch device optimizations */
+@media (hover: none) and (pointer: coarse) {
+  .top-btn::after {
+    display: none; /* Hide tooltip on touch devices */
+  }
+
+  .top-btn:hover {
+    transform: none;
+  }
+
+  .top-btn:active {
+    transform: scale(0.95);
+    background: #c82333;
+  }
+}
+
+/* Print styles - hide button when printing */
+@media print {
+  .back-to-top-btn {
+    display: none !important;
+  }
+}
+
+/* Safe area insets for notched devices */
+@supports (padding: max(0px)) {
+  .back-to-top-btn {
+    right: max(30px, env(safe-area-inset-right));
+    bottom: max(100px, env(safe-area-inset-bottom));
+  }
+
+  @media (max-width: 768px) {
+    .back-to-top-btn {
+      right: max(20px, env(safe-area-inset-right));
+      bottom: max(90px, env(safe-area-inset-bottom));
+    }
+  }
+
+  @media (max-width: 480px) {
+    .back-to-top-btn {
+      right: max(15px, env(safe-area-inset-right));
+      bottom: max(80px, env(safe-area-inset-bottom));
+    }
+  }
+}
+
+/* Performance optimizations for low-end devices */
+@media (max-width: 768px) and (prefers-reduced-data: reduce) {
+  .top-btn::before {
+    display: none;
+  }
+
+  .top-btn {
+    animation: none;
+  }
+}
+
+/* Focus styles for accessibility */
+.top-btn:focus {
+  outline: 2px solid var(--fpt-blue);
+  outline-offset: 2px;
+}
+
+.top-btn:focus:not(:focus-visible) {
+  outline: none;
+}

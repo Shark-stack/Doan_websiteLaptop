@@ -1,0 +1,15 @@
+Bộ xử lý (CPU): AMD Ryzen 5 7535HS.
+
+Bộ nhớ RAM: 16GB LPDDR5X 7500MT/s (tích hợp trên mainboard, không nâng cấp được).
+
+Ổ cứng: 512GB PCIe Gen4 NVMe SSD.
+
+Card đồ họa (GPU): NVIDIA GeForce RTX 4050 6GB GDDR6.
+
+Màn hình: 15.6 inch Full HD (1920x1080), tấm nền IPS, tần số quét 144Hz.
+
+Cổng kết nối: 1x USB Type-C 4 (Full-featured), 2x USB-A 3.2 Gen 2, 1x USB-A 2.0, 1x HDMI 2.1, và jack âm thanh.
+
+Hệ điều hành: Windows 11 Home.
+
+Trọng lượng: Khoảng 2.1 kg.

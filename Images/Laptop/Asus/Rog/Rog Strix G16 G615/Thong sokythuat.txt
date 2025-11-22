@@ -1,0 +1,13 @@
+Tên sản phẩm ROG Strix G16 G615
+Dòng máy ROG series
+CPU Intel Core i5-13450HX (Thế hệ 13, 10 nhân – 16 luồng, tối đa 4.6GHz)
+VGA NVIDIA GeForce RTX 4050 Laptop GPU 6GB GDDR6
+Màn hình 16.0 inch FHD+ (1920×1200), IPS, 165Hz, 100% sRGB, 300 nits
+RAM / Bộ nhớ 16GB DDR5-4800MHz (2 khe, nâng cấp tối đa 32GB) / 512GB SSD PCIe 4.0 NVMe
+Màu sắc Đen (tùy phiên bản ROG)
+Hệ điều hành Windows 11 Home
+Cổng kết nối 1 × HDMI 2.1, 2 × USB-C (1 hỗ trợ DisplayPort 1.4 + Power Delivery), 2 × USB-A, LAN RJ45, Jack 3.5mm
+Kết nối không dây Wi-Fi 6E, Bluetooth 5.2
+Pin 90 Wh, 4 Cell, sạc nhanh
+Trọng lượng ~2.1 kg
+Thông tin chi tiết Core i5-13450HX / RTX 4050 6GB / 16GB DDR5 / 512GB SSD / 16" FHD+ IPS 165Hz / Windows 11

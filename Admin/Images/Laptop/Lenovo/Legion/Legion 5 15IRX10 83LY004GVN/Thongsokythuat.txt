@@ -1,0 +1,13 @@
+Tên sản phẩm Lenovo Legion 5 15IRX10 (83LY004GVN)
+Dòng máy Legion Series
+CPU Intel Core i7-14700HX (20 nhân / 28 luồng, boost ~5.5 GHz)
+GPU NVIDIA GeForce RTX 5060 8GB GDDR7
+Màn hình 15.1 inch, WQXGA OLED, 165Hz, 100% DCI-P3, ~500 nits, Dolby Vision, DisplayHDR True Black 600
+RAM / Bộ nhớ 24GB DDR5-4800 (2×12GB, hỗ trợ tối đa 32GB) / 1TB SSD PCIe Gen4 (có khe trống)
+Màu sắc Eclipse Black
+Hệ điều hành Windows 11 Home
+Cổng kết nối 1× USB-C 3.2 Gen2 / USB4, 3× USB-A 3.2 Gen1, 1× HDMI 2.1, 1× RJ45 LAN, 1× jack tai nghe/mic combo, E-camera shutter switch
+Kết nối không dây Wi-Fi 7, Bluetooth 5.4
+Pin 4-cell, 80Wh
+Trọng lượng ~1.9 kg
+Thông tin chi tiết i7-14700HX / RTX 5060 8GB / RAM 24GB / SSD 1TB / 15.1″ OLED / Windows 11

@@ -1,0 +1,13 @@
+Tên sản phẩm Dell Gaming G15 5530
+Dòng máy Gaming Series
+Màn hình 15.6 inch, Full HD (1920×1080), WVA/IPS, 120Hz hoặc 165Hz, độ sáng 250–300 nits
+CPU Intel Core i7-13650HX (14 nhân / 20 luồng, tối đa 4.90GHz, 24MB cache)
+GPU NVIDIA GeForce RTX 3050 6GB GDDR6 (Ray Tracing, DLSS)
+RAM 16GB DDR5 4800MHz (2 khe, hỗ trợ tối đa 32GB)
+Bộ nhớ 512GB SSD PCIe NVMe (có khe mở rộng)
+Màu sắc Dark Shadow Grey
+Hệ điều hành Windows 11 Home bản quyền + Office Home & Student 2024
+Kết nối 1× USB-C 3.2 Gen 2 (DisplayPort), 3× USB-A 3.2 Gen 1, HDMI, RJ-45, jack 3.5mmKhông dây Wi-Fi 6, Bluetooth
+Pin 3-cell 56Wh hoặc 6-cell 86Wh
+Trọng lượng 2.65 – 2.81 kg
+Thông tin chi tiết Core i7-13650HX / RTX 3050 6GB / 15.6″ FHD IPS 120–165Hz / RAM DDR5 tối đa 32GB / SSD 512GB mở rộng / Windows 11

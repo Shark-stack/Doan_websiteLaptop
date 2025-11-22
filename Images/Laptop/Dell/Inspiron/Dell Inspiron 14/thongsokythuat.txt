@@ -1,0 +1,13 @@
+Tên sản phẩm Dell Inspiron 14
+Dòng máy Inspiron Series
+Màn hình 14 inch, FHD+ (1920×1200), tỷ lệ 16:10
+CPU/Chip Qualcomm Snapdragon X Plus X1P-64-100 (ARM, tích hợp NPU AI)
+GPU Adreno tích hợp (trên Snapdragon X Plus)
+RAM 16GB LPDDR5X (Onboard, tốc độ cao)
+Bộ nhớ 512GB SSD M.2 NVMe PCIe
+Màu sắc Black, Blue
+Hệ điều hành Windows 11 ARM Edition + Office Home & Student 2024
+Kết nối USB-C, USB-A, HDMI, jack 3.5mm, Wi-Fi 6E, Bluetooth 5.x
+Pin Dung lượng tiêu chuẩn (chưa công bố, tối ưu cho ARM)
+Trọng lượng 1.4 kg
+Thông tin chi tiết Snapdragon X Plus / NPU AI / RAM 16GB LPDDR5X / SSD 512GB / Màn hình 14″ FHD+ 16:10 / Windows 11

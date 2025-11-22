@@ -1,0 +1,13 @@
+Tên sản phẩm MacBook Air 15-inch M4 (2025)
+Dòng máy MacBook Air
+CPU Apple M4 (10 nhân: 4 hiệu năng + 6 tiết kiệm điện)
+VGA GPU tích hợp 10 nhân, hỗ trợ ray tracing phần cứng
+Màn hình 15.3 inch Liquid Retina (2880×1864), 500 nit, True Tone, dải màu P3, 1 tỷ màu
+RAM/Bộ nhớ 16GB Unified (tùy chọn 24GB/32GB) / SSD 256GB (tùy chọn 512GB–2TB)
+Màu sắc Sky Blue, Midnight
+Hệ điều hành macOS Sequoia (hỗ trợ Apple Intelligence)
+Cổng kết nối MagSafe 3, 2 × Thunderbolt 4 (USB-C), jack tai nghe 3.5mm
+Kết nối không dây Wi-Fi 6E, Bluetooth 5.3
+Pin 66.5 Wh
+Trọng lượng ~1.51 kg
+Thông tin chi tiết M4 10CPU / 10GPU / 16GB / 256GB / 15.3" 2880×1864

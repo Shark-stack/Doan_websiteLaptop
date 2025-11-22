@@ -1,0 +1,8 @@
+Dòng máy:	HP Victus 16	Dòng laptop gaming tầm trung của HP, nổi tiếng với thiết kế mỏng hơn, tối giản hơn so với HP Omen.
+CPU:	Intel Core i7-13700HX	Mạnh hơn i7-13650HX. Chip HX thế hệ 13 cao cấp, thường có 16 nhân / 24 luồng (8 P-cores, 8 E-cores), tốc độ tối đa cao hơn. Cực kỳ mạnh cho chơi game, render và lập trình.
+RAM:	32GB	Gấp đôi RAM so với tiêu chuẩn 16GB. Lý tưởng cho đa nhiệm nặng, mở nhiều tab, và các ứng dụng làm việc chuyên nghiệp (ví dụ: chạy máy ảo, chỉnh sửa video 4K).
+Ổ cứng	512GB SSD:	Tiêu chuẩn. Nên cân nhắc nâng cấp nếu bạn muốn cài đặt nhiều game AAA.
+Màn hình:	16.1 inch	Kích thước lớn hơn (16.1" so với 15.6"). Tỷ lệ khung hình thường là 16:9 hoặc 16:10 (nếu là WQXGA), mang lại không gian hiển thị rộng hơn.
+Tần số quét:	165Hz	Tần số quét cao, đảm bảo hình ảnh siêu mượt mà trong các game hành động và bắn súng tốc độ cao.
+Card đồ họa (GPU):	NVIDIA GeForce RTX 4050 6GB	Thế hệ mới nhất (RTX 40 Series), hiệu suất vượt trội RTX 3050. Hỗ trợ DLSS 3 và Frame Generation (tạo khung hình bằng AI), giúp tăng FPS lên đáng kể trong các game mới, mang lại trải nghiệm 165Hz tốt hơn.
+Hệ điều hành:	Windows 11	Đã bao gồm bản quyền.

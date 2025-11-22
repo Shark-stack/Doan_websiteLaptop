@@ -1,0 +1,21 @@
+LENOVO Legion 5 15IRX10 83LY004GVN
+ Dòng máy    Legion 5 Series
+ CPU        Intel Core i7-14700HX (20 nhân / 28 luồng), boost lên ~5.50 GHz
+ VGA        NVIDIA GeForce RTX 5060 8GB GDDR7
+ Màn hình   15.1 inch WQXGA (2560×1600), OLED, 165 Hz, 100% DCI-P3, độ sáng ~500 nits, Dolby Vision, DisplayHDR True Black 600
+ RAM/Bộ nhớ 24GB DDR5-4800 (2 × 12GB) (hỗ trợ lên đến 32GB) / 1TB SSD PCIe Gen4 (có khe trống)
+ Màu sắc    Eclipse Black
+ Hệ điều hành Windows 11 Home
+ Cổng kết nối 1 x USB-C 3.2 Gen2 / USB4 
+               3 x USB-A 3.2 Gen1 
+               HDMI 2.1 
+               RJ45 LAN 
+               Jack tai nghe/micro combo
+               E-camera shutter switch
+ Kết nối không dây Wi-Fi 7 + Bluetooth 5.4
+ Pin        4 cell, 80 Wh
+ Trọng lượng ~1,9 kg
+ Thông tin chi tiết i7-14700HX / 24GB / 1TB SSD / 15.1 inch OLED / RTX 5060 8GB
+
+ Giá: 46.990.000đ
+

@@ -1,0 +1,48 @@
+CPU: Intel Core i5-1230U (12 nhân, 12 luồng, xung nhịp tối đa 4.4 GHz) hoặc Intel Core i7-1355U (10 nhân, 12 luồng, xung nhịp tối đa 5.0 GHz)
+
+GPU: Intel Iris Xe Graphics tích hợp
+
+ Bộ nhớ & Lưu trữ
+
+RAM: 8GB hoặc 16GB LPDDR4x 4266 MHz (onboard)
+
+Ổ cứng: 256GB, 512GB hoặc 1TB SSD PCIe Gen4 NVMe
+
+ Màn hình
+Kích thước: 13.3 inch
+
+Độ phân giải: 2.8K (2880 x 1800)
+
+Tấm nền: OLED, UWVA, edge-to-edge glass, micro-edge
+
+Độ sáng: 400 nits
+
+Công nghệ: HDR, 100% DCI-P3
+
+ Cổng kết nối
+
+USB: 2x USB Type-A, 1x USB Type-C
+
+HDMI: 1x HDMI 2.1
+
+Jack âm thanh: 1x 3.5mm
+
+Đầu đọc thẻ nhớ: 1x SD card reader
+
+ Kết nối không dây
+
+Wi-Fi: Wi-Fi 6E
+
+Bluetooth: Bluetooth 5.3
+
+Pin & Hệ điều hành
+
+Pin: 4-cell, 66 Wh
+
+Hệ điều hành: Windows 11 Home
+
+Kích thước & Trọng lượng
+
+Kích thước: 322 x 210.7 x 19.6 mm
+
+Trọng lượng: Khoảng 1.52 kg

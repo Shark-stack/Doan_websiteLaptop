@@ -1,0 +1,13 @@
+Tên sản phẩm	MSI Katana 15 HX B14WGK-022VN
+ Dòng máy	Katana Series
+ CPU	Intel Core i9-14900HX (24 nhân / 32 luồng) - 5.80 GHz
+ VGA	NVIDIA GeForce RTX 5070, GDDR7 8GB
+ Màn hình	15.6 inch QHD (2560x1440), IPS, 165 Hz, độ phủ màu 100% DCI-P3
+ RAM/Bộ nhớ	32GB DDR5 5600MHz (Hỗ trợ tối đa 96 GB)/ 1TB SSD PCIe Gen4
+ Màu sắc	Black
+ Hệ điều hành	Window 11 Home
+ Cổng kết nối	1 x USB Type-C (USB 3.2 Gen2 / DisplayPort / Power Delivery) - 3 x USB Type-A (USB 3.2 Gen2) - 1 x HDMI 2.1 (8K@60Hz hoặc 4K@120Hz) - 1 x RJ45 LAN - 1 x jack tai nghe/mic combo (3.5 mm)
+ Kết nối không dây	Wi-Fi 6 + Bluetooth 5.2
+ Pin	4 cell, 75 Wh
+ Trọng lượng	~2.4 kg
+ Thông tin chi tiết	i9-14900HX/AI/32GB/1TB/15.6 inch 2.5K/RTX 5070 8GB

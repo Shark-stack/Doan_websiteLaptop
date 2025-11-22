@@ -1,0 +1,23 @@
+LENOVO ThinkBook 14 G8 IRL 21SG007RVN
+ Dòng máy    ThinkBook 14 Series
+ CPU        Intel Core 5 210H (8 nhân / 12 luồng) - 2.20 GHz (boost lên tới 4.8 GHz)
+ VGA        Intel Integrated Graphics
+ Màn hình   14.0 inch WUXGA (1920x1200), IPS, 300 nits, chống chói (Anti-glare), 45% NTSC, 60 Hz
+ RAM/Bộ nhớ 16GB DDR5-5600 (1 x 16GB SO-DIMM,2 khe, hỗ trợ tối đa 64GB) / 1TB SSD M.2 2242 PCIe 4.0×4 NVMe
+ Màu sắc    Arctic Grey (Xám)
+ Hệ điều hành Windows 11 Home
+ Cổng kết nối 1 x USB-A (USB 3.2 Gen1, 5 Gbps)
+              1 x USB-A Always-On (USB 3.2 Gen1)
+              1 x USB-C (USB 3.2 Gen2 / PD 3.0 / DisplayPort 1.4)
+              1 x USB-C (Thunderbolt 4 / USB4 40Gbps / PD 3.0 / DisplayPort 2.1)
+              1 x HDMI 2.1 (up to 4K@60Hz)
+              1 x Jack tai nghe/mic 3.5mm
+              1 x RJ-45 LAN
+              1 x SD card reader
+ Kết nối không dây Wi-Fi 6E (802.11ax 2×2) + Bluetooth 5.3
+ Pin        45 Wh
+ Trọng lượng ~1.36 kg
+ Thông tin chi tiết Core 5-210H / 16GB / 1TB SSD / 14″ WUXGA / Intel Graphics
+
+ Giá: 20.990.000đ
+

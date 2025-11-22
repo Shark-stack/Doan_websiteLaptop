@@ -1,0 +1,13 @@
+Tên sản phẩm HP Victus 16 R0374TX (AY8Y7PA)
+Dòng máy Victus Series
+CPU Intel Core i7-13700HX (16 nhân, 24 luồng, tối đa 5.0 GHz)
+GPU NVIDIA GeForce RTX 4050 6GB, hỗ trợ DLSS 3 & Frame Generation
+Màn hình 16.1 inch, FHD, 165Hz, IPS/WVA, chống chói
+RAM / Bộ nhớ 32GB DDR5 / 512GB SSD PCIe
+Màu sắc Xám đậm (Shadow Black)
+Hệ điều hành Windows 11 Home
+Cổng kết nối 1× USB Type-C, 2× USB Type-A, 1× HDMI 2.1, jack 3.5mm, SD card reader
+Kết nối không dây Wi-Fi 6, Bluetooth 5.2
+Pin 4-cell, 70Wh
+Trọng lượng ~2.46 kg
+Thông tin chi tiết i7-13700HX / RTX 4050 6GB / RAM 32GB / SSD 512GB / 16.1″ FHD 165Hz / Windows 11

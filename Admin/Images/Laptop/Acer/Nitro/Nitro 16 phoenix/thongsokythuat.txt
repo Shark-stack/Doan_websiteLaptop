@@ -1,0 +1,13 @@
+Tên sản phẩm Acer Nitro 16 AN16-41-R50Z
+Dòng máy Nitro series
+CPU AMD Ryzen 5 7640HS (Zen 4, 6 nhân – 12 luồng, 4.3GHz – 5.0GHz)
+VGA NVIDIA GeForce RTX 4050 6GB GDDR6, TGP 140W (Dynamic Boost), DLSS 3, Ray Tracing
+Màn hình 16 inch WUXGA (1920×1200), IPS, 165Hz, 16:10, 100% sRGB, ~400 nits
+RAM / Bộ nhớ 16GB DDR5 5600MHz (2×8GB, nâng cấp tối đa 32GB) / 512GB SSD NVMe PCIe Gen4
+Màu sắc Obsidian Black
+Hệ điều hành Windows 11 Home bản quyền
+Cổng kết nối HDMI 2.1, USB Type-C (Power Delivery + DisplayPort), USB 3.2, LAN (RJ45)
+Kết nối không dây Wi-Fi 6E, Bluetooth 5.2 (hoặc mới hơn)
+Pin 90 Wh, 4 Cell
+Trọng lượng ~2.7 kg
+Thông tin chi tiết Ryzen 5 7640HS / RTX 4050 6GB / 16GB DDR5 / 512GB SSD / 16" WUXGA IPS 165Hz / Windows 11

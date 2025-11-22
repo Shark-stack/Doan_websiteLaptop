@@ -1,0 +1,48 @@
+CPU: Intel Core i5-1335U (10 nhân, 12 luồng, xung nhịp tối đa 4.6 GHz) hoặc Intel Core i7-1355U (10 nhân, 12 luồng, xung nhịp tối đa 5.0 GHz) 
+Hỗ Trợ HP
+
+GPU: Intel Iris Xe Graphics tích hợp
+
+ Bộ nhớ & Lưu trữ
+
+RAM: 8GB, 16GB hoặc 32GB LPDDR4x (tùy cấu hình)
+
+Ổ cứng: 256GB, 512GB hoặc 1TB SSD PCIe NVMe
+
+ Màn hìn
+Kích thước: 14.0 inch
+
+Độ phân giải: FHD (1920 x 1080)
+
+Tấm nền: IPS, cảm ứng đa điểm
+
+Độ sáng: 250 nits
+
+Tần số quét: 60Hz
+
+Cổng kết nối
+
+USB: 1x USB Type-C, 2x USB Type-A
+
+HDMI: 1x HDMI 2.1
+
+Jack âm thanh: 1x 3.5mm
+
+Đầu đọc thẻ nhớ: 1x SD card reader
+
+ Kết nối không dây
+
+Wi-Fi: Wi-Fi 6E
+
+Bluetooth: Bluetooth 5.3
+
+ Pin & Hệ điều hành
+
+Pin: 4 Cell, 43Wh hoặc 45Wh
+
+Hệ điều hành: Windows 11 Home
+
+ Kích thước & Trọng lượng
+Kích thước: 322 x 210.7 x 19.6 mm
+
+Trọng lượng: Khoảng 1.52 kg

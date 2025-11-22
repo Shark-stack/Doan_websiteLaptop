@@ -1,0 +1,13 @@
+Tên sản phẩm	Macbook Air 13 M2 2024
+ Dòng máy	Macbook Air
+ CPU	Apple M2 (8 nhân CPU)
+ VGA	8 nhân GPU
+ Màn hình	13.6 inch (2560 x 1664) Liquid Retina, độ sáng 500 nit, 1 tỷ màu, P3
+ RAM/Bộ nhớ	8GB - 16GB (tùy cấu hình) / 256GB - 512GB - 1TB - 2TB (tùy chọn)
+ Màu sắc	Silver, Yellow
+ Hệ điều hành	MacOS
+ Cổng kết nối	1 x MagSafe 3 - 2 x Thunderbolt 4 / USB-C - 1 x jack tai nghe 3.5mm
+ Kết nối không dây	Wi-Fi 6E + Bluetooth 5.3
+ Pin	~53.6 Wh, sạc nhanh
+ Trọng lượng	~1.24 kg
+ Thông tin chi tiết	M2 8CPU/8GPU/16GB/256GB/13.6 inch 2560 x 1664 pixels

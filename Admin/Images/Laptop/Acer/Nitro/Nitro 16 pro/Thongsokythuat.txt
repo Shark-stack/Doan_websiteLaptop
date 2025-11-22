@@ -1,0 +1,13 @@
+Tên sản phẩm Acer Nitro V 16 ProPanel (ANV16-41-R6ZY)
+Dòng máy Nitro Series
+CPU AMD Ryzen 5 8645HS (6 nhân – 12 luồng, 4.3GHz – 5.0GHz)
+VGA NVIDIA GeForce RTX 3050 6GB GDDR6
+Màn hình 16 inch WUXGA (1920×1200), IPS, 165Hz, 100% sRGB
+RAM / Bộ nhớ 16GB DDR5 5600MHz / 512GB SSD NVMe (hỗ trợ nâng cấp tối đa ~4TB)
+Màu sắc Obsidian Black (đen)
+Hệ điều hành Windows 11 Home SL
+Cổng kết nối 1 × USB Type-C (USB4 trên một số bản, hỗ trợ DisplayPort), USB-A, HDMI 2.1, jack tai nghe 3.5mm
+Kết nối không dây Wi-Fi 6E, Bluetooth 5.3
+Pin 57 Wh, 4 Cell
+Trọng lượng ~2.5 kg
+Thông tin chi tiết Ryzen 5 8645HS / RTX 3050 6GB / 16GB DDR5 / 512GB SSD / 16″ WUXGA IPS 165Hz / Windows 11

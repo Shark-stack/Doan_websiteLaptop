@@ -1,0 +1,534 @@
+* {
+  margin: 0px;
+  padding: 0px;
+}
+
+/* FPT Theme - Quản lý ảnh sản phẩm */
+.image-form {
+  background: linear-gradient(135deg, #ffffff 0%, #f8fbff 100%);
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 8px 32px rgba(0, 84, 166, 0.12);
+  margin-bottom: 40px;
+  border: 1px solid #e6f0ff;
+  backdrop-filter: blur(10px);
+  position: relative;
+  overflow: hidden;
+}
+
+.image-form::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(135deg, #e2001a, #ff6b00);
+  background: linear-gradient(135deg, #e2001a, #ff6b00, #e2001a);
+  background-size: 200% 100%;
+  animation: fptGradient 3s ease infinite;
+}
+
+@keyframes fptGradient {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.image-form h2 {
+  color: #003366;
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 25px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.image-form h2 i {
+  color: #e2001a;
+  background: linear-gradient(135deg, #e2001a, #ff6b00);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 25px;
+  margin-bottom: 25px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.form-group label {
+  font-weight: 600;
+  color: #003366;
+  font-size: 14px;
+  margin-bottom: 5px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.form-group select,
+.form-group input[type="number"],
+.form-group input[type="file"] {
+  padding: 12px 16px;
+  border: 2px solid #d1e3ff;
+  border-radius: 10px;
+  font-size: 14px;
+  transition: all 0.3s ease;
+  background: #ffffff;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: #003366;
+}
+
+.form-group select:focus,
+.form-group input[type="number"]:focus {
+  outline: none;
+  border-color: #e2001a;
+  box-shadow: 0 0 0 3px rgba(226, 0, 26, 0.1);
+  transform: translateY(-2px);
+}
+
+.form-group input[type="file"] {
+  padding: 10px;
+  border: 2px dashed #b3d1ff;
+  background: #f0f7ff;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.form-group input[type="file"]:hover {
+  border-color: #e2001a;
+  background: #ffe6e9;
+}
+
+.form-group small {
+  color: #666;
+  font-size: 12px;
+  margin-top: 4px;
+}
+
+.form-actions {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 25px;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #e2001a, #ff6b00);
+  color: white;
+  padding: 14px 32px;
+  border: none;
+  border-radius: 10px;
+  font-weight: 700;
+  font-size: 15px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  box-shadow: 0 4px 15px rgba(226, 0, 26, 0.3);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.btn-primary:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(226, 0, 26, 0.4);
+  background: linear-gradient(135deg, #ff6b00, #e2001a);
+}
+
+.btn-primary:active {
+  transform: translateY(-1px);
+}
+
+/* Danh sách ảnh */
+.list-section h2 {
+  color: #003366;
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 25px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.list-section h2 i {
+  color: #e2001a;
+  background: linear-gradient(135deg, #e2001a, #ff6b00);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.images-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 25px;
+  margin-top: 20px;
+}
+
+.image-card {
+  background: linear-gradient(135deg, #ffffff 0%, #f8fbff 100%);
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0, 84, 166, 0.1);
+  overflow: hidden;
+  transition: all 0.4s ease;
+  border: 1px solid #e6f0ff;
+  position: relative;
+}
+
+.image-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(135deg, #e2001a, #ff6b00);
+  transform: scaleX(0);
+  transition: transform 0.3s ease;
+}
+
+.image-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 40px rgba(0, 84, 166, 0.15);
+}
+
+.image-card:hover::before {
+  transform: scaleX(1);
+}
+
+.image-preview {
+  height: 220px;
+  overflow: hidden;
+  position: relative;
+  background: #f0f7ff;
+}
+
+.image-preview img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.image-card:hover .image-preview img {
+  transform: scale(1.05);
+}
+
+.image-info {
+  padding: 20px;
+}
+
+.image-info h4 {
+  margin: 0 0 12px 0;
+  color: #003366;
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1.4;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.image-info p {
+  margin: 6px 0;
+  font-size: 14px;
+  color: #666;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.image-info p strong {
+  color: #003366;
+  font-weight: 600;
+  min-width: 80px;
+}
+
+.image-actions {
+  padding: 18px 20px;
+  border-top: 1px solid #e6f0ff;
+  display: flex;
+  gap: 12px;
+  background: #f8fbff;
+}
+
+.btn-action {
+  padding: 10px 18px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  flex: 1;
+  justify-content: center;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.btn-action.view {
+  background: linear-gradient(135deg, #00a650, #008040);
+  color: white;
+}
+
+.btn-action.delete {
+  background: linear-gradient(135deg, #e2001a, #c40015);
+  color: white;
+}
+
+.btn-action:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.btn-action:active {
+  transform: translateY(-1px);
+}
+
+/* No data state */
+.no-data {
+  text-align: center;
+  padding: 60px 20px;
+  background: linear-gradient(135deg, #f8fbff, #e6f0ff);
+  border-radius: 16px;
+  border: 2px dashed #b3d1ff;
+}
+
+.no-data i {
+  font-size: 64px;
+  background: linear-gradient(135deg, #e2001a, #ff6b00);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 20px;
+  display: block;
+}
+
+.no-data p {
+  color: #003366;
+  font-size: 18px;
+  font-weight: 600;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Message styles */
+.message {
+  padding: 16px 20px;
+  border-radius: 10px;
+  margin-bottom: 25px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-weight: 600;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.message.success {
+  background: linear-gradient(135deg, #e8f5e8, #d0e8d0);
+  color: #006400;
+  border: 1px solid #00a650;
+  border-left: 4px solid #00a650;
+}
+
+.message.error {
+  background: linear-gradient(135deg, #ffe8e8, #ffd0d0);
+  color: #8b0000;
+  border: 1px solid #e2001a;
+  border-left: 4px solid #e2001a;
+}
+
+/* Header actions */
+.header-actions {
+  display: flex;
+  gap: 15px;
+}
+
+.btn-back {
+  background: linear-gradient(135deg, #003366, #002244);
+  color: white;
+  padding: 12px 24px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(0, 51, 102, 0.3);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.btn-back:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(0, 51, 102, 0.4);
+  background: linear-gradient(135deg, #002244, #003366);
+}
+
+/* File input custom styling */
+.form-group input[type="file"]::file-selector-button {
+  background: linear-gradient(135deg, #e2001a, #ff6b00);
+  color: white;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 6px;
+  margin-right: 12px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.form-group input[type="file"]::file-selector-button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(226, 0, 26, 0.3);
+}
+
+/* FPT Brand Badge */
+.fpt-badge {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  background: linear-gradient(135deg, #e2001a, #ff6b00);
+  color: white;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* Loading animation for image preview */
+.image-preview {
+  position: relative;
+}
+
+.image-preview.loaded::before {
+  display: none;
+}
+
+@keyframes loading {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}
+
+/* FPT Color Variables */
+:root {
+  --fpt-red: #e2001a;
+  --fpt-orange: #ff6b00;
+  --fpt-blue: #003366;
+  --fpt-light-blue: #0066cc;
+  --fpt-green: #00a650;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .form-row {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .images-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .image-form {
+    padding: 20px;
+    margin-bottom: 30px;
+  }
+
+  .image-card {
+    margin-bottom: 0;
+  }
+
+  .image-actions {
+    flex-direction: column;
+  }
+
+  .btn-action {
+    flex: none;
+  }
+
+  .header-actions {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .btn-back {
+    justify-content: center;
+  }
+
+  .fpt-badge {
+    position: relative;
+    top: auto;
+    right: auto;
+    margin-bottom: 15px;
+    display: inline-block;
+  }
+}
+
+@media (max-width: 480px) {
+  .image-form {
+    padding: 16px;
+    border-radius: 12px;
+  }
+
+  .images-grid {
+    gap: 16px;
+  }
+
+  .image-info {
+    padding: 16px;
+  }
+
+  .image-actions {
+    padding: 16px;
+  }
+
+  .btn-primary {
+    padding: 12px 24px;
+    font-size: 14px;
+  }
+}
+
+/* FPT Logo Watermark */
+.admin-container {
+  position: relative;
+}
+
+.admin-container::after {
+  content: "FPT Shop";
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  color: rgba(226, 0, 26, 0.1);
+  font-size: 120px;
+  font-weight: 900;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  z-index: -1;
+  pointer-events: none;
+  transform: rotate(-15deg);
+}

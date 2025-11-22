@@ -1,0 +1,21 @@
+LENOVO Legion 5 15AHP10 83M0002YVN
+ Dòng máy    Legion 5 Series
+ CPU        AMD Ryzen 7 260 (8 nhân) - 3.8 GHz (boost 5.1 GHz)
+ VGA        NVIDIA GeForce RTX 5050 8GB GDDR7
+ Màn hình   15.1 inch WQXGA (2560x1600) OLED, 165 Hz, 100% DCI-P3, 500 nits, Dolby Vision, HDR True Black 600
+ RAM/Bộ nhớ 16GB DDR5 5600MHz (hỗ trợ tối đa 64GB) / 512GB SSD PCIe Gen4 (còn khe nâng cấp)
+ Màu sắc    Eclipse Black
+ Hệ điều hành Windows 11 Home
+ Cổng kết nối 1 x USB-C 3.2 Gen2 (10Gbps) 
+              1 x USB-C (USB4) 
+              3 x USB-A 3.2 Gen1 
+              1 x HDMI 2.1 
+              1 x RJ45 LAN 
+              1 x jack tai nghe/mic combo 
+              E-camera switch
+ Kết nối không dây Wi-Fi 7 + Bluetooth 5.4
+ Pin        4 cell, 80 Wh, sạc nhanh 245W
+ Trọng lượng ~1.9 kg
+ Thông tin chi tiết Ryzen 7 260/16GB/512GB SSD/15.1 inch 2.5K OLED/RTX 5050 8GB
+
+ Giá: 	37.990.000đ

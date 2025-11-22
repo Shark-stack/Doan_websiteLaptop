@@ -1,0 +1,13 @@
+Tên sản phẩm Acer Aspire AL14-52M-32KV (Gen 2)
+Dòng máy Acer Aspire
+CPU Intel Core i3-1305U (Thế hệ 13, Raptor Lake, 5 nhân – 6 luồng, 3.3GHz – 4.5GHz)
+VGA Intel UHD Graphics (tích hợp)
+Màn hình 14 inch WUXGA (1920×1200), IPS, 16:10, 60Hz, 300 nits
+RAM/Bộ nhớ 8GB DDR5 4800MHz (1×8GB, 2 khe, nâng tối đa 64GB) / SSD 256GB NVMe PCIe (nâng cấp được)
+Màu sắc Xám (tùy phiên bản)
+Hệ điều hành Windows 11 Home bản quyền
+Cổng kết nối 1 × USB-C (sạc PD, DisplayPort), 3 × USB-A, 1 × HDMI 1.4, khe MicroSD, jack 3.5mm
+Kết nối không dây Wi-Fi 6 (AX201), Bluetooth 5.1 (hoặc cao hơn)
+Pin ~58 Whr, 3 Cell
+Trọng lượng ~1.5 kg
+Thông tin chi tiết Core i3-1305U / Intel UHD / 8GB DDR5 / 256GB SSD / 14" WUXGA IPS 16:10 / Windows 11

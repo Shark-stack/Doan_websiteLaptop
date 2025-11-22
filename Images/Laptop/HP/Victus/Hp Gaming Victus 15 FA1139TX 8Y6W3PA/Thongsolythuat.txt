@@ -1,0 +1,13 @@
+Tên sản phẩm HP Victus 15 FA1139TX (8Y6W3PA)
+Dòng máy Victus Series
+CPU Intel Core i5-12450H (8 nhân, 12 luồng, tối đa 4.4GHz, 12MB L3 cache)
+GPU NVIDIA GeForce RTX 2050 4GB GDDR6 (Laptop GPU)
+Màn hình 15.6 inch, IPS, Full HD (1920×1080), 144Hz, chống chói
+RAM / Bộ nhớ 16GB DDR4-3200 (2×8GB) / SSD 512GB PCIe NVMe
+Màu sắc Xám đậm (Shadow Black)
+Hệ điều hành Windows 11 Home bản quyền
+Cổng kết nối 1× USB Type-C, 2× USB Type-A, 1× HDMI 2.1, jack 3.5mm, SD card reader
+Kết nối không dây Wi-Fi 6, Bluetooth 5.2
+Pin 4-cell, 70Wh
+Trọng lượng ~2.3 kg
+Thông tin chi tiết Core i5-12450H / RTX 2050 4GB / RAM 16GB / SSD 512GB / 15.6″ FHD 144Hz IPS / Windows 11

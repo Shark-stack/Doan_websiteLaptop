@@ -1,0 +1,778 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+  background: #111;
+  color: #fff;
+  line-height: 1.5;
+  font-size: 15px;
+}
+
+/* ================== SECTION TITLE ================== */
+.section-title-home {
+  font-size: 25px;
+  font-weight: bold;
+  text-align: left;
+  margin: 25px 0 15px 0;
+  padding: 0 15px;
+}
+
+/* ================== GIA ĐÌNH SUM HỌP ================== */
+.section-sumhop {
+  max-width: 1100px;
+  margin: 30px auto;
+  padding: 0 15px;
+}
+
+.grid-sumhop {
+  display: grid;
+  grid-template-columns: 1fr 2fr 1fr;
+  gap: 12px;
+  min-height: 0;
+  min-width: 0;
+}
+
+.grid-sumhop .left,
+.grid-sumhop .right {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-height: 0;
+}
+
+.grid-sumhop .item {
+  position: relative;
+  border-radius: 8px;
+  overflow: hidden;
+  background: #222;
+  min-height: 0;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.grid-sumhop .left .item.small {
+  aspect-ratio: 1/1;
+  flex: 1;
+}
+
+.grid-sumhop .right .item.small {
+  aspect-ratio: 1/1;
+  flex: 1;
+}
+
+.grid-sumhop .item.big {
+  aspect-ratio: 2/3;
+}
+
+.grid-sumhop img {
+  width: 100%;
+  height: 100%;
+  transition: transform 0.3s;
+  display: block;
+  object-fit: cover;
+}
+
+.grid-sumhop img:hover {
+  cursor: pointer;
+  transform: scale(1.05);
+}
+
+.caption {
+  position: absolute;
+  bottom: 10px;
+  left: 10px;
+  font-size: 13px;
+  color: #fff;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.6);
+  z-index: 2;
+}
+
+.caption h3 {
+  font-size: 14px;
+  margin-bottom: 2px;
+  font-weight: bold;
+}
+
+.caption p {
+  font-size: 12px;
+  margin-bottom: 4px;
+}
+
+.caption a {
+  font-size: 12px;
+  color: #ffd700;
+  text-decoration: underline;
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+
+.caption a:hover {
+  color: #ffed4e;
+}
+
+/* ================== SIM ================== */
+:root {
+  --max-width: 1100px;
+  --card-gap: 12px;
+  --card-min-width: 200px;
+}
+
+.farem {
+  max-width: var(--max-width);
+  margin: 30px auto;
+  padding: 0 15px;
+}
+
+.banner_sim img {
+  width: 100%;
+  max-height: 260px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+.fivenet.sim-title {
+  font-size: 20px;
+  margin-bottom: 12px;
+  color: #00ccff;
+  padding: 0 5px;
+}
+
+/* slider sim */
+.sim-slider {
+  position: relative;
+}
+
+.sim-container {
+  display: flex;
+  gap: var(--card-gap);
+  overflow-x: auto;
+  padding: 8px;
+  scroll-behavior: smooth;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none; /* Firefox */
+  scroll-padding: 0 20px;
+}
+
+.sim-container::-webkit-scrollbar {
+  display: none; /* Chrome, Safari, Edge */
+}
+
+/* Nút điều hướng */
+.sim-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(0, 0, 0, 0.5);
+  color: #fff;
+  border: none;
+  font-size: 22px;
+  padding: 12px;
+  border-radius: 50%;
+  cursor: pointer;
+  z-index: 10;
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.3s ease;
+  backdrop-filter: blur(4px);
+  width: 44px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.sim-slider:hover .sim-btn {
+  opacity: 1;
+  visibility: visible;
+}
+
+.sim-btn:hover {
+  background: rgba(0, 0, 0, 0.75);
+  transform: translateY(-50%) scale(1.1);
+}
+
+.sim-btn.prev {
+  left: 8px;
+}
+.sim-btn.next {
+  right: 8px;
+}
+
+/* Card */
+.sim-card {
+  min-width: 220px;
+  max-width: 280px;
+  background: #1c1c1c;
+  border-radius: 8px;
+  padding: 14px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+  transition: all 0.3s ease;
+  flex: 0 0 auto;
+  color: #fff;
+  border: 1px solid transparent;
+}
+
+.sim-card:hover {
+  cursor: pointer;
+  border: 1px solid #ff3c3c;
+  transform: translateY(-6px);
+  box-shadow: 0 8px 20px rgba(255, 60, 60, 0.2);
+}
+
+.sim-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.sim-info {
+  flex: 1;
+}
+
+.sim-info .sim-brand {
+  font-size: 13px;
+  color: #ccc;
+  display: block;
+  margin-bottom: 4px;
+}
+
+.sim-info h3 {
+  font-size: 15px;
+  font-weight: bold;
+  color: #fff;
+  margin: 0 0 6px;
+  line-height: 1.3;
+}
+
+.sim-info .price {
+  font-size: 16px;
+  font-weight: 700;
+  color: #ff3c3c;
+  margin-bottom: 6px;
+  display: block;
+}
+
+.sim-info p {
+  font-size: 13px;
+  color: #eee;
+  margin: 0;
+  line-height: 1.4;
+}
+
+.sim-icon img {
+  width: 48px;
+  height: auto;
+  flex-shrink: 0;
+}
+
+/* ================== CAM KẾT ================== */
+.ck-container {
+  max-width: 1100px;
+  margin: 50px auto;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+  padding: 0 15px;
+}
+
+.ck-item {
+  flex: 1 1 200px;
+  text-align: center;
+  padding: 15px 12px;
+  background: #171717;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  transition: all 0.3s ease;
+  border: 1px solid #2a2a2a;
+}
+
+.ck-item:hover {
+  cursor: pointer;
+  transform: translateY(-5px);
+  border-color: #ff3c3c;
+  box-shadow: 0 8px 20px rgba(255, 60, 60, 0.15);
+}
+
+.ck-item img {
+  width: 50px;
+  margin-bottom: 8px;
+  transition: transform 0.3s ease;
+}
+
+.ck-item:hover img {
+  transform: scale(1.1);
+}
+
+.ck-item h3 {
+  font-size: 15px;
+  color: #fff;
+  margin-bottom: 5px;
+  font-weight: 600;
+}
+
+.ck-item p {
+  font-size: 13px;
+  color: #ccc;
+  line-height: 1.4;
+}
+
+/* ========== ENHANCED RESPONSIVE BREAKPOINTS ========== */
+
+/* Large tablets and small desktops (1025px - 1200px) */
+@media (max-width: 1200px) {
+  .section-sumhop,
+  .farem,
+  .ck-container {
+    max-width: 900px;
+  }
+
+  .grid-sumhop {
+    gap: 10px;
+  }
+
+  .sim-card {
+    min-width: 200px;
+  }
+}
+
+/* Tablets (769px - 1024px) */
+@media (max-width: 1024px) {
+  .section-sumhop,
+  .farem,
+  .ck-container {
+    max-width: 100%;
+    padding: 0 20px;
+  }
+
+  .grid-sumhop {
+    grid-template-columns: 1fr 1.5fr 1fr;
+    gap: 8px;
+  }
+
+  .caption {
+    bottom: 8px;
+    left: 8px;
+  }
+
+  .caption h3 {
+    font-size: 13px;
+  }
+
+  .caption p,
+  .caption a {
+    font-size: 11px;
+  }
+
+  .sim-card {
+    min-width: 180px;
+    padding: 12px;
+  }
+
+  .sim-info h3 {
+    font-size: 14px;
+  }
+
+  .sim-info .price {
+    font-size: 15px;
+  }
+
+  .ck-item {
+    flex: 1 1 180px;
+  }
+}
+
+/* Small tablets and large phones (577px - 768px) */
+@media (max-width: 768px) {
+  .section-title-home {
+    font-size: 22px;
+    text-align: center;
+    margin: 20px 0 12px 0;
+  }
+
+  .section-sumhop,
+  .farem,
+  .ck-container {
+    padding: 0 15px;
+    margin: 20px auto;
+  }
+
+  .grid-sumhop {
+    grid-template-columns: 1fr;
+    gap: 10px;
+    height: auto;
+  }
+
+  .grid-sumhop .left,
+  .grid-sumhop .right {
+    flex-direction: row;
+    gap: 10px;
+  }
+
+  .grid-sumhop .left .item.small,
+  .grid-sumhop .right .item.small {
+    aspect-ratio: 1/1;
+    flex: 1;
+  }
+
+  .grid-sumhop .item.big {
+    aspect-ratio: 16/9;
+    order: -1;
+  }
+
+  .caption {
+    bottom: 6px;
+    left: 6px;
+  }
+
+  .caption h3 {
+    font-size: 12px;
+  }
+
+  .caption p,
+  .caption a {
+    font-size: 10px;
+  }
+
+  .banner_sim img {
+    max-height: 200px;
+  }
+
+  .fivenet.sim-title {
+    font-size: 18px;
+    text-align: center;
+  }
+
+  .sim-card {
+    min-width: 160px;
+    padding: 10px;
+  }
+
+  .sim-info h3 {
+    font-size: 13px;
+  }
+
+  .sim-info .price {
+    font-size: 14px;
+  }
+
+  .sim-info p {
+    font-size: 12px;
+  }
+
+  .sim-icon img {
+    width: 40px;
+  }
+
+  .sim-btn {
+    width: 40px;
+    height: 40px;
+    padding: 8px;
+    font-size: 18px;
+  }
+
+  .ck-container {
+    gap: 12px;
+    margin: 30px auto;
+  }
+
+  .ck-item {
+    flex: 1 1 150px;
+    padding: 12px 10px;
+  }
+
+  .ck-item h3 {
+    font-size: 14px;
+  }
+
+  .ck-item p {
+    font-size: 12px;
+  }
+}
+
+/* Mobile phones (481px - 576px) */
+@media (max-width: 576px) {
+  body {
+    font-size: 14px;
+  }
+
+  .section-title-home {
+    font-size: 20px;
+    margin: 15px 0 10px 0;
+  }
+
+  .section-sumhop,
+  .farem,
+  .ck-container {
+    padding: 0 12px;
+    margin: 15px auto;
+  }
+
+  .grid-sumhop .left,
+  .grid-sumhop .right {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .grid-sumhop .item.big {
+    aspect-ratio: 4/3;
+  }
+
+  .caption {
+    bottom: 5px;
+    left: 5px;
+  }
+
+  .caption h3 {
+    font-size: 11px;
+  }
+
+  .caption p,
+  .caption a {
+    font-size: 9px;
+  }
+
+  .banner_sim img {
+    max-height: 150px;
+    margin-bottom: 10px;
+  }
+
+  .fivenet.sim-title {
+    font-size: 16px;
+  }
+
+  .sim-container {
+    padding: 5px;
+    gap: 8px;
+  }
+
+  .sim-card {
+    min-width: 140px;
+    padding: 8px;
+  }
+
+  .sim-content {
+    flex-direction: column;
+    text-align: center;
+    gap: 8px;
+  }
+
+  .sim-info h3 {
+    font-size: 12px;
+  }
+
+  .sim-info .price {
+    font-size: 13px;
+  }
+
+  .sim-info p {
+    font-size: 11px;
+  }
+
+  .sim-icon img {
+    width: 35px;
+  }
+
+  .sim-btn {
+    display: none; /* Hide buttons on very small screens */
+  }
+
+  .ck-container {
+    gap: 8px;
+    margin: 25px auto;
+  }
+
+  .ck-item {
+    flex: 1 1 120px;
+    padding: 10px 8px;
+  }
+
+  .ck-item img {
+    width: 40px;
+    margin-bottom: 6px;
+  }
+
+  .ck-item h3 {
+    font-size: 13px;
+  }
+
+  .ck-item p {
+    font-size: 11px;
+  }
+}
+
+/* Very small phones (320px - 480px) */
+@media (max-width: 480px) {
+  .section-title-home {
+    font-size: 18px;
+  }
+
+  .section-sumhop,
+  .farem,
+  .ck-container {
+    padding: 0 10px;
+  }
+
+  .grid-sumhop {
+    gap: 8px;
+  }
+
+  .grid-sumhop .left,
+  .grid-sumhop .right {
+    gap: 6px;
+  }
+
+  .sim-card {
+    min-width: 130px;
+  }
+
+  .ck-container {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .ck-item {
+    flex: 1 1 auto;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-align: left;
+    padding: 12px;
+  }
+
+  .ck-item img {
+    width: 35px;
+    margin-bottom: 0;
+    flex-shrink: 0;
+  }
+
+  .ck-content {
+    flex: 1;
+  }
+
+  .ck-item h3 {
+    margin-bottom: 2px;
+    font-size: 14px;
+  }
+
+  .ck-item p {
+    font-size: 12px;
+  }
+}
+
+/* Landscape orientation for mobile */
+@media (max-height: 500px) and (orientation: landscape) {
+  .section-sumhop {
+    margin: 20px auto;
+  }
+
+  .grid-sumhop {
+    grid-template-columns: 1fr 1.5fr 1fr;
+  }
+
+  .grid-sumhop .left,
+  .grid-sumhop .right {
+    flex-direction: column;
+  }
+
+  .ck-container {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  .ck-item {
+    flex: 1 1 150px;
+  }
+}
+
+/* High-DPI displays */
+@media (min-resolution: 192dpi) {
+  .grid-sumhop img,
+  .banner_sim img,
+  .sim-icon img,
+  .ck-item img {
+    image-rendering: -webkit-optimize-contrast;
+    image-rendering: crisp-edges;
+  }
+}
+
+/* Reduced motion for accessibility */
+@media (prefers-reduced-motion: reduce) {
+  .grid-sumhop img,
+  .grid-sumhop .item,
+  .sim-card,
+  .ck-item,
+  .sim-btn {
+    transition: none;
+    transform: none;
+  }
+
+  .grid-sumhop img:hover,
+  .sim-card:hover,
+  .ck-item:hover {
+    transform: none;
+  }
+
+  .sim-container {
+    scroll-behavior: auto;
+  }
+}
+
+/* Touch device optimizations */
+@media (hover: none) and (pointer: coarse) {
+  .sim-btn {
+    opacity: 1;
+    visibility: visible;
+    background: rgba(0, 0, 0, 0.7);
+  }
+
+  .sim-card:hover {
+    transform: none;
+    border-color: transparent;
+  }
+
+  .sim-card:active {
+    border-color: #ff3c3c;
+    transform: scale(0.98);
+  }
+
+  .ck-item:hover {
+    transform: none;
+  }
+
+  .ck-item:active {
+    transform: scale(0.98);
+  }
+}
+
+/* Print styles */
+@media print {
+  .section-sumhop,
+  .farem,
+  .ck-container {
+    break-inside: avoid;
+  }
+
+  .sim-btn,
+  .sim-container::-webkit-scrollbar {
+    display: none !important;
+  }
+
+  .sim-container {
+    overflow: visible;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .sim-card {
+    min-width: 200px;
+    margin: 5px;
+    border: 1px solid #000 !important;
+    color: #000 !important;
+    background: #fff !important;
+  }
+}

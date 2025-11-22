@@ -1,0 +1,13 @@
+    Tên sản phẩm ASUS Vivobook E1404
+    Dòng máy Vivobook Series
+    CPU AMD Ryzen™ 5 7520U (4 nhân, 8 luồng, xung nhịp tối đa 4.3GHz)
+    VGA AMD Radeon™ Graphics (tích hợp)
+    Màn hình 15.6 inch, Full HD (1920×1080), IPS, chống chói, 250 nits, 45% NTSC, chứng nhận TÜV Rheinland giảm ánh sáng xanh
+    RAM / Bộ nhớ 16GB LPDDR5 5500MHz (onboard, không nâng cấp) / 512GB SSD NVMe PCIe
+    Màu sắc Cool Silver, Mixed Black, Grey Green
+    Hệ điều hành Windows 11 Home
+    Cổng kết nối 1× USB-C 3.2 (Power Delivery) + 1× USB-A 3.2 + 1× USB-A 2.0 + 1× HDMI + Jack tai nghe 3.5mm
+    Kết nối không dây Wi-Fi 6E, Bluetooth 5.2
+    Pin 4 cell ~90Wh, sạc nhanh 60% trong ~49 phút
+    Trọng lượng ~1.63 kg
+    Thông tin chi tiết Ryzen 5 7520U / Radeon Graphics / 16GB RAM / 512GB SSD / 15.6″ FHD IPS / Windows 11 Home

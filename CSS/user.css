@@ -1,0 +1,169 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Roboto", sans-serif;
+  background: #1f1f1f; /* nền tối */
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  gap: 40px;
+  padding: 50px;
+}
+
+.image-box img {
+  max-width: 400px;
+  width: 100%;
+  border-radius: 12px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+}
+
+.user-container {
+  background: #111;
+  padding: 40px 30px;
+  border-radius: 12px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+  width: 360px;
+  animation: fadeIn 0.4s ease;
+  position: relative;
+}
+
+/* Nút đóng */
+.close {
+  position: absolute;
+  top: 12px;
+  right: 18px;
+  font-size: 22px;
+  cursor: pointer;
+  color: #fff;
+}
+
+/* Form */
+.form {
+  display: none;
+  flex-direction: column;
+  color: #fff;
+}
+.form.active {
+  display: flex;
+}
+
+.form h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 22px;
+  font-weight: 600;
+  color: #fff;
+}
+
+/* Input */
+.form input {
+  margin: 10px 0;
+  padding: 14px;
+  border: 1px solid #333;
+  border-radius: 25px;
+  font-size: 15px;
+  background: #222;
+  color: #fff;
+  outline: none;
+  transition: 0.3s;
+}
+.form input:focus {
+  border-color: #ff6a00;
+  box-shadow: 0 0 6px rgba(255, 106, 0, 0.6);
+}
+
+/* Button */
+.form button {
+  padding: 14px;
+  background: #ff6a00;
+  color: #fff;
+  border: none;
+  border-radius: 25px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 12px;
+  transition: 0.3s;
+}
+.form button:hover {
+  background: #e65c00;
+}
+
+/* Link */
+.form p {
+  text-align: center;
+  margin-top: 15px;
+  font-size: 14px;
+  color: #bbb;
+}
+.form a {
+  color: #ff6a00;
+  text-decoration: none;
+  font-weight: 500;
+}
+.form a:hover {
+  text-decoration: underline;
+}
+
+/* Thêm vào CSS/user.css hiện tại của bạn */
+.message {
+  padding: 10px;
+  margin-bottom: 15px;
+  border-radius: 4px;
+  text-align: center;
+  font-weight: 500;
+}
+
+.message.success {
+  background: #d4edda;
+  color: #155724;
+  border: 1px solid #c3e6cb;
+}
+
+.message.error {
+  background: #f8d7da;
+  color: #721c24;
+  border: 1px solid #f5c6cb;
+}
+
+.user-menu {
+  position: relative;
+  display: inline-block;
+}
+
+.user-menu .user-dropdown {
+  display: none;
+  position: absolute;
+  right: 0;
+  top: 40px;
+  background: #fff;
+  border: 1px solid #ddd;
+  padding: 10px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+  z-index: 10;
+}
+
+.user-menu:hover .user-dropdown {
+  display: block;
+}
+
+/* Hiệu ứng */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

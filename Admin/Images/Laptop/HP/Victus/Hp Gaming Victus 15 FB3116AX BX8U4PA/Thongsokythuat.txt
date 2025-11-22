@@ -1,0 +1,13 @@
+Tên sản phẩm HP Victus 15 FB3116AX (BX8U4PA)
+Dòng máy Victus Series
+CPU AMD Ryzen 5 7535HS (6 nhân, 12 luồng, 3.3 – 4.55 GHz)
+GPU AMD Radeon RX 6550M 4GB GDDR6
+Màn hình 15.6 inch, IPS, Full HD (1920×1080), 144Hz, chống chói, 300 nits
+RAM / Bộ nhớ 8GB DDR5-4800 MHz / SSD 512GB PCIe Gen4 NVMe
+Màu sắc Xám đậm (Shadow Black)
+Hệ điều hành Windows 11 Home
+Cổng kết nối 1× USB Type-C, 2× USB Type-A 3.0, 1× HDMI 2.1, jack 3.5mm, SD card reader
+Kết nối không dây Wi-Fi 6, Bluetooth 5.2
+Pin 4-cell, 70Wh
+Trọng lượng ~2.3 kg
+Thông tin chi tiết Ryzen 5 7535HS / RX 6550M 4GB / RAM 8GB / SSD 512GB / 15.6″ FHD 144Hz IPS / Windows 11

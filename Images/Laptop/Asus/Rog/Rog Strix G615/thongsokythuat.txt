@@ -1,0 +1,13 @@
+Tên sản phẩm ASUS ROG Strix G615 (2025)
+Dòng máy ROG Series
+CPU Intel® Core™ Ultra 9 285H (2.9GHz – 5.4GHz, 16 nhân 16 luồng, 24MB Cache, tích hợp Intel® AI Boost NPU ~13 TOPS)
+VGA NVIDIA® GeForce RTX™ 5070 Ti Laptop GPU, 12GB GDDR7 (ROG Boost 1595MHz @105W)
+Màn hình 16.0 inch, WQXGA (2560×1600), OLED, 240Hz, 0.2ms, 400 nits SDR, 100% DCI-P3, chống chói
+RAM / Bộ nhớ 32GB LPDDR5X 7467MHz (onboard, không nâng cấp) / 1TB SSD PCIe 4.0 NVMe (2 khe M.2, hỗ trợ mở rộng)
+Màu sắc Đen (ROG Obsidian Black)
+Hệ điều hành Windows 11 Pro
+Cổng kết nối 1× HDMI 2.1 FRL + 1× Thunderbolt™ 4 (DP/PD, 40Gbps) + 1× USB-C 3.2 Gen 2 (DP/PD/G-SYNC, 10Gbps) + 2× USB-A 3.2 Gen 2 (10Gbps) + Jack 3.5mm + đầu đọc thẻ SD (UHS-II)
+Kết nối không dây Wi-Fi 6E, Bluetooth 5.2
+Pin 4 cell ~90Wh, hỗ trợ sạc nhanh
+Trọng lượng ~2.1 kg
+Thông tin chi tiết Core Ultra 9 285H / RTX 5070 Ti 12GB / 16″ OLED 240Hz / 32GB RAM / 1TB SSD / Windows 11 Pro

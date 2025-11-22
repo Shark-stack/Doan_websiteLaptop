@@ -1,0 +1,13 @@
+ Tên sản phẩm	MacBook Pro 14 M4
+ Dòng máy	Macbook Pro
+ CPU	Apple M4 (10 nhân)
+ VGA	8 nhân GPU (có tùy chọn 10 GPU)
+ Màn hình	Liquid Retina XDR 14,2 inch (3024 × 1964), ProMotion up to 120Hz, dải màu P3
+ RAM/Bộ nhớ	16GB (tùy chọn 24GB) / 512GB - 1TB (tùy chọn)
+ Màu sắc	Black, Silver
+ Hệ điều hành	MacOS
+ Cổng kết nối	3 × Thunderbolt 5 - HDMI - Khe thẻ SDXC - Jack tai nghe - MagSafe 3
+ Kết nối không dây	Wi-Fi 6E + Bluetooth 5.3
+ Pin	~72,4 Wh, sạc nhanh
+ Trọng lượng	~1.55 kg
+ Thông tin chi tiết	M4 10CPU/10GPU/16GB/512GB/14.2 inch 3024 x 1964 pixels

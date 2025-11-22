@@ -1,0 +1,13 @@
+Tên sản phẩm Lenovo Legion 7 16IAX10 (83KY001VVN)
+Dòng máy Legion Series
+CPU Intel Core Ultra 9 275HX (24 nhân, 2.7–5.4 GHz, 36MB Cache)
+GPU NVIDIA GeForce RTX 5070 8GB GDDR7
+Màn hình 16.0 inch WQXGA OLED, 240Hz, 500 nits, 100% DCI-P3, DisplayHDR True Black 1000, Glossy, Dolby Vision, G-SYNC, Low Blue Light
+RAM / Bộ nhớ 32GB DDR5-5600 (2×16GB, hỗ trợ nâng tối đa) / 1TB SSD M.2 PCIe 4.0 NVMe (còn khe trống)
+Màu sắc Glacier White
+Hệ điều hành Windows 11 Home + Office Home & Student 2024 bản quyền
+Cổng kết nối 1× USB-A 3.2 Gen1 (5Gbps), 1× USB-A 3.2 Gen1 (Always On), 1× USB-C 3.2 Gen2 (10Gbps, DisplayPort 2.1), 1× USB-C Thunderbolt 4 / USB4 40Gbps, 1× HDMI 2.1 (hỗ trợ tới 8K/60Hz), 1× jack tai nghe/mic combo 3.5mm, 1× đầu đọc thẻ SD, 1× cổng nguồn sạc riêng
+Kết nối không dây Wi-Fi 7 (802.11be 2×2), Bluetooth 5.4
+Pin 84 Wh
+Trọng lượng ~2.00 kg
+Thông tin chi tiết Ultra 9 275HX / 32GB / 1TB SSD / 16″ OLED 240Hz / RTX 5070 8GB

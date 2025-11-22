@@ -1,0 +1,13 @@
+Tên sản phẩm HP Envy x360 13
+Dòng máy Envy Series
+CPU Intel Core i5-1230U (12C/12T, tối đa 4.4GHz) hoặc Intel Core i7-1355U (10C/12T, tối đa 5.0GHz)
+GPU Intel Iris Xe Graphics (tích hợp)
+Màn hình 13.3 inch, OLED, 2.8K (2880×1800), HDR, 100% DCI-P3, 400 nits, cảm ứng đa điểm, edge-to-edge glass
+RAM / Bộ nhớ 8GB hoặc 16GB LPDDR4x 4266MHz (onboard) / SSD 256GB – 1TB PCIe Gen4 NVMe
+Màu sắc Bạc sang trọng (Aluminum)
+Hệ điều hành Windows 11 Home bản quyền
+Cổng kết nối 2× USB Type-A, 1× USB Type-C, HDMI 2.1, jack 3.5mm, SD card reader
+Kết nối không dây Wi-Fi 6E, Bluetooth 5.3
+Pin 4-cell, 66Wh
+Trọng lượng ~1.52 kg
+Thông tin chi tiết Core i5-1230U / Iris Xe / RAM 8GB / SSD 512GB / 13.3″ 2.8K OLED Touch / Windows 11
